@@ -1,0 +1,327 @@
+{
+ "id": "1-fintech-eco-system",
+ "title": "1. FinTech Eco System",
+ "subtitle": "Meaning, evolution, ecosystem, types, trends and Arthashastra in FinTech",
+ "subject": "FinTech",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Define FinTech and explain its characteristics",
+    "Trace the evolution from FinTech 1.0 to 3.5",
+    "Identify ecosystem players and their roles",
+    "Classify FinTech types with Indian examples",
+    "Evaluate merits, challenges and global trends",
+    "Relate Arthashastra principles to FinTech"
+   ]
+  },
+  {
+   "type": "think",
+   "title": "What makes a service FinTech?",
+   "q": "A tea-stall owner starts accepting UPI QR payments. Which features of this change make it FinTech rather than just a new way of paying?",
+   "a": "Technology (a mobile app and a shared payment network) has changed how a financial service is delivered: payments are instant, cashless, low cost and need no card machine. FinTech is innovation in how finance is delivered, not just an app."
+  },
+  {
+   "type": "cards",
+   "title": "Key terms: flip to check",
+   "cards": [
+    [
+     "FinTech",
+     "Technology-enabled innovation in financial services that creates new business models, products or processes."
+    ],
+    [
+     "Ecosystem",
+     "The network of firms, institutions, regulators, investors and customers that deliver financial services together."
+    ],
+    [
+     "TechFin",
+     "A large technology company with customers and data that extends into financial services."
+    ],
+    [
+     "Unbundling",
+     "Splitting a bank's bundle of services into specialised offerings by different firms."
+    ],
+    [
+     "Rebundling",
+     "A platform adding adjacent services after it gains scale."
+    ],
+    [
+     "Embedded finance",
+     "Financial services built inside non-financial apps."
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Characteristics of FinTech",
+   "items": [
+    "Digital-first delivery through apps and APIs",
+    "Customer-centric journeys",
+    "Speed and low cost through automation",
+    "Data-driven decisions",
+    "Scalability through cloud and APIs",
+    "Collaboration between start-ups, banks and regulators"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Evolution of FinTech",
+   "steps": [
+    [
+     "FinTech 1.0",
+     "1866-1967: telegraph cable, early electronic transfers"
+    ],
+    [
+     "FinTech 2.0",
+     "1967-2008: ATMs, SWIFT, online and core banking"
+    ],
+    [
+     "FinTech 3.0",
+     "2008 onwards: start-ups, smartphones, Bitcoin, UPI"
+    ],
+    [
+     "FinTech 3.5",
+     "Emerging economies: mobile money and public rails"
+    ]
+   ],
+   "foot": "Based on Arner, Barberis and Buckley (2016)."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Which phase saw start-ups and smartphones reshape finance after the 2008 crisis?",
+   "opts": [
+    "FinTech 1.0",
+    "FinTech 2.0",
+    "FinTech 3.0",
+    "None of these"
+   ],
+   "ans": 2,
+   "exp": "FinTech 3.0 began after the 2008 crisis with start-ups, smartphones and cryptocurrencies."
+  },
+  {
+   "type": "flow",
+   "title": "A UPI payment across the ecosystem",
+   "steps": [
+    [
+     "Customer opens a UPI app",
+     "Start-up app"
+    ],
+    [
+     "Payer's bank verifies PIN",
+     "Financial institution"
+    ],
+    [
+     "NPCI switch routes request",
+     "Infrastructure body"
+    ],
+    [
+     "Payee's bank credits account",
+     "Financial institution"
+    ],
+    [
+     "Both get confirmation",
+     "Seconds"
+    ]
+   ],
+   "foot": "RBI regulates the chain; NPCI operates the shared rails."
+  },
+  {
+   "type": "table",
+   "title": "Players and their roles",
+   "head": [
+    "Player",
+    "Role",
+    "Indian examples"
+   ],
+   "rows": [
+    [
+     "FinTech start-ups",
+     "Innovate and own the customer interface",
+     "Razorpay, Zerodha"
+    ],
+    [
+     "Financial institutions",
+     "Licences, capital, trust",
+     "SBI, HDFC Bank"
+    ],
+    [
+     "Technology firms",
+     "Cloud, AI and security",
+     "AWS, Infosys Finacle"
+    ],
+    [
+     "Regulators",
+     "Rules and consumer protection",
+     "RBI, SEBI, IRDAI"
+    ],
+    [
+     "Investors / VCs",
+     "Fund early-stage growth",
+     "Sequoia, Accel"
+    ],
+    [
+     "Infrastructure bodies",
+     "Shared payment and identity rails",
+     "NPCI, UIDAI"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Which body operates the shared rails behind UPI?",
+   "opts": [
+    "SEBI",
+    "NPCI",
+    "IRDAI",
+    "UIDAI"
+   ],
+   "ans": 1,
+   "exp": "The National Payments Corporation of India operates UPI; the RBI regulates payment systems."
+  },
+  {
+   "type": "cards",
+   "title": "Types of FinTech",
+   "cards": [
+    [
+     "Payments",
+     "PhonePe, Google Pay, Razorpay"
+    ],
+    [
+     "Lending",
+     "Lendingkart, P2P platforms, TReDS"
+    ],
+    [
+     "WealthTech",
+     "Groww, Zerodha Coin, ET Money"
+    ],
+    [
+     "InsurTech",
+     "PolicyBazaar, Digit"
+    ],
+    [
+     "RegTech",
+     "Automated KYC, AML and reporting"
+    ],
+    [
+     "Crypto and blockchain",
+     "Exchanges, tokens, tokenisation pilots"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Merits and challenges",
+   "cols": [
+    [
+     "Merits",
+     [
+      "Financial inclusion of the unbanked",
+      "Lower cost and faster service",
+      "Transparency and traceability",
+      "Personalised products"
+     ]
+    ],
+    [
+     "Challenges",
+     [
+      "Cyber-security and fraud",
+      "Data privacy",
+      "Regulatory uncertainty",
+      "Digital divide",
+      "Systemic risk"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Global trends",
+   "items": [
+    "Embedded finance",
+    "Open banking and Account Aggregators",
+    "Buy Now Pay Later",
+    "CBDCs such as the digital rupee",
+    "Generative AI in service and advice",
+    "Green FinTech and ESG data"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Arthashastra principles in FinTech",
+   "head": [
+    "Principle",
+    "FinTech application"
+   ],
+   "rows": [
+    [
+     "Kosha (treasury) must be protected",
+     "Cyber-security, escrow, custody of funds"
+    ],
+    [
+     "Accounts and audit",
+     "Audit trails, immutable ledgers"
+    ],
+    [
+     "Prevention of embezzlement",
+     "ML-based fraud detection"
+    ],
+    [
+     "Spies (gudhapurusha)",
+     "AML and transaction monitoring"
+    ],
+    [
+     "Fair weights and prices",
+     "Transparent pricing and Key Fact Statements"
+    ],
+    [
+     "Welfare (yogakshema)",
+     "Inclusion and Direct Benefit Transfer"
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Which principle fits digital lending?",
+   "q": "Digital lending apps sometimes hide charges or harass borrowers. Which Arthashastra principle best addresses this, and how?",
+   "a": "Fair weights, measures and prices: honest dealing means clear disclosure of cost (Key Fact Statement) and fair recovery. Yogakshema (welfare) also supports protecting borrowers. Modern RBI norms put these ideas into rules."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "In Arthashastra, which element corresponds to the treasury?",
+   "opts": [
+    "Danda",
+    "Mitra",
+    "Kosha",
+    "Durga"
+   ],
+   "ans": 2,
+   "exp": "Kosha is the treasury, parallel to safeguarding customer funds in FinTech."
+  },
+  {
+   "type": "bullets",
+   "title": "Case: why UPI worked",
+   "items": [
+    "Open, interoperable standards: any app can pay any account",
+    "Virtual payment address and QR",
+    "Two-factor authentication: device plus PIN",
+    "Real-time settlement at low or no cost to users",
+    "Built on Aadhaar and Jan Dhan accounts"
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "FinTech is technology-enabled innovation in financial services",
+    "It evolved through telegraph, ATM and SWIFT, start-up and inclusion phases",
+    "Many players must collaborate for the ecosystem to work",
+    "Merits come with privacy, cyber and systemic risks",
+    "Arthashastra themes of treasury, audit and welfare still apply"
+   ]
+  }
+ ]
+}

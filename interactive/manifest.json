@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1-fintech-eco-system",
+    "title": "1. FinTech Eco System",
+    "subject": "FinTech",
+    "file": "interactive/1-fintech-eco-system.json",
+    "slideCount": 19,
+    "quizCount": 3
+  },
+  {
+    "id": "2-digital-economy",
+    "title": "2. Digital Economy",
+    "subject": "FinTech",
+    "file": "interactive/2-digital-economy.json",
+    "slideCount": 20,
+    "quizCount": 3
+  },
+  {
+    "id": "3-innovation-and-disruption",
+    "title": "3. Innovation and Disruption",
+    "subject": "FinTech",
+    "file": "interactive/3-innovation-and-disruption.json",
+    "slideCount": 20,
+    "quizCount": 3
+  },
+  {
+    "id": "4-fintech-landscape",
+    "title": "4. FinTech Landscape",
+    "subject": "FinTech",
+    "file": "interactive/4-fintech-landscape.json",
+    "slideCount": 20,
+    "quizCount": 3
+  },
+  {
+    "id": "5-regulatory-and-compliance",
+    "title": "5. Regulatory and Compliance",
+    "subject": "FinTech",
+    "file": "interactive/5-regulatory-and-compliance.json",
+    "slideCount": 20,
+    "quizCount": 3
+  }
+]

@@ -1,0 +1,367 @@
+{
+ "id": "4-fintech-landscape",
+ "title": "4. FinTech Landscape",
+ "subtitle": "5G, mobile apps, cloud, web technologies, AI, fraud detection, APIs and cyber-security",
+ "subject": "FinTech",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Explain 5G and smartphone impact",
+    "Describe cloud service and deployment models",
+    "Summarise web technologies in FinTech",
+    "Apply AI and ML to fraud detection",
+    "Explain API-driven banking and cyber-security"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "5G capabilities",
+   "cards": [
+    [
+     "Ultra-low latency",
+     "Response in milliseconds supports real-time trading and checks."
+    ],
+    [
+     "High speed",
+     "Smooth video KYC and large data transfers."
+    ],
+    [
+     "Network slicing",
+     "Dedicated virtual networks for critical services."
+    ],
+    [
+     "Massive IoT",
+     "Many connected devices can pay automatically."
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Anatomy of a secure mobile payment",
+   "steps": [
+    [
+     "User opens app",
+     "Phone"
+    ],
+    [
+     "Biometric or PIN",
+     "Authentication"
+    ],
+    [
+     "Token and device binding",
+     "No card number shared"
+    ],
+    [
+     "Network authorises",
+     "Bank and network"
+    ],
+    [
+     "Confirmation",
+     "Screen"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Tokenisation protects card payments by...",
+   "opts": [
+    "Storing the card number on the shop device",
+    "Replacing the card number with a unique token",
+    "Removing the PIN",
+    "Using only cash"
+   ],
+   "ans": 1,
+   "exp": "A token replaces the real card number, so a leaked token is useless elsewhere."
+  },
+  {
+   "type": "compare",
+   "title": "Customer experience: before and after",
+   "cols": [
+    [
+     "Before",
+     [
+      "Branch visits and queues",
+      "Paper forms",
+      "Fixed hours",
+      "One-size products"
+     ]
+    ],
+    [
+     "After",
+     [
+      "App self-service",
+      "eKYC and eSign",
+      "24x7 chatbots",
+      "Personalised offers"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Cloud models",
+   "head": [
+    "Model",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "IaaS",
+     "Rented virtual servers",
+     "Amazon EC2"
+    ],
+    [
+     "PaaS",
+     "Platform to build apps",
+     "Google App Engine"
+    ],
+    [
+     "SaaS",
+     "Ready software",
+     "Salesforce"
+    ],
+    [
+     "Public cloud",
+     "Shared provider infrastructure",
+     "AWS, Azure"
+    ],
+    [
+     "Private cloud",
+     "Dedicated to one firm",
+     "Bank data centre"
+    ],
+    [
+     "Hybrid cloud",
+     "Public plus private",
+     "Sensitive data private"
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Data in India",
+   "q": "Why does the RBI require payment system data to be stored in India?",
+   "a": "To give regulators full and timely access for supervision, investigation and consumer protection, and to reduce legal and jurisdictional risk of data held abroad."
+  },
+  {
+   "type": "cards",
+   "title": "Web technologies",
+   "cards": [
+    [
+     "Web 2.0",
+     "Interactive, user-driven web."
+    ],
+    [
+     "Rapid web design",
+     "Wireframes and frameworks such as Bootstrap."
+    ],
+    [
+     "JavaScript",
+     "Browser language; Node.js on servers."
+    ],
+    [
+     "JSON",
+     "Lightweight data-exchange format."
+    ],
+    [
+     "HTTPS",
+     "Encrypted web traffic."
+    ],
+    [
+     "XSS",
+     "Injecting malicious scripts into pages."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "AI in FinTech",
+   "head": [
+    "Application",
+    "How AI helps"
+   ],
+   "rows": [
+    [
+     "Credit scoring",
+     "Predicts repayment from many data points"
+    ],
+    [
+     "Chatbots",
+     "Natural language processing"
+    ],
+    [
+     "Algorithmic trading",
+     "Rule-based automated orders"
+    ],
+    [
+     "Underwriting",
+     "Faster risk assessment"
+    ],
+    [
+     "Generative AI",
+     "Drafts and summarises"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "ML fraud-detection pipeline",
+   "steps": [
+    [
+     "Collect data",
+     "Transactions, devices"
+    ],
+    [
+     "Build features",
+     "Amount, place, time"
+    ],
+    [
+     "Train model",
+     "Learn normal patterns"
+    ],
+    [
+     "Score in real time",
+     "Flag anomalies"
+    ],
+    [
+     "Review and learn",
+     "Human feedback"
+    ]
+   ],
+   "foot": "Example: a card used in Chennai and London ten minutes apart is flagged."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "A genuine transaction wrongly flagged as fraud is called a...",
+   "opts": [
+    "False negative",
+    "False positive",
+    "True positive",
+    "Drift"
+   ],
+   "ans": 1,
+   "exp": "A false positive blocks a legitimate customer; a false negative lets fraud pass."
+  },
+  {
+   "type": "compare",
+   "title": "Supervised vs unsupervised learning",
+   "cols": [
+    [
+     "Supervised",
+     [
+      "Needs labelled fraud examples",
+      "Predicts known patterns",
+      "Weak on new fraud types"
+     ]
+    ],
+    [
+     "Unsupervised",
+     [
+      "No labels needed",
+      "Finds unusual behaviour",
+      "More false positives"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "How an API call works",
+   "steps": [
+    [
+     "App sends request",
+     "With token"
+    ],
+    [
+     "Gateway authenticates",
+     "OAuth"
+    ],
+    [
+     "Bank system processes",
+     "Balance or payment"
+    ],
+    [
+     "Response returned",
+     "Seconds"
+    ]
+   ],
+   "foot": "Benefit: faster partner integration without rebuilding core systems."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Which Indian framework lets customers share financial data through APIs with consent?",
+   "opts": [
+    "Account Aggregator",
+    "FASTag",
+    "RuPay",
+    "AePS"
+   ],
+   "ans": 0,
+   "exp": "The Account Aggregator framework delivers consent-based data sharing."
+  },
+  {
+   "type": "table",
+   "title": "Fraud types and controls",
+   "head": [
+    "Fraud",
+    "Control"
+   ],
+   "rows": [
+    [
+     "Phishing and vishing",
+     "Education and alerts"
+    ],
+    [
+     "SIM swap",
+     "Device binding, SIM-change monitoring"
+    ],
+    [
+     "QR and collect scams",
+     "Clear prompts: PIN is for paying only"
+    ],
+    [
+     "Mule accounts",
+     "Network analysis, onboarding checks"
+    ],
+    [
+     "Account takeover",
+     "Behavioural biometrics, MFA"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Cyber-security essentials",
+   "items": [
+    "CIA triad: confidentiality, integrity, availability",
+    "Encryption in transit and at rest",
+    "Multi-factor authentication",
+    "Least privilege and zero trust",
+    "Logging, monitoring and incident response"
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Secure by design",
+   "q": "How can design make the secure behaviour the easy choice for users?",
+   "a": "Use sensible defaults, risk-based authentication that adds friction only when needed, clear warnings at the point of risk, and simple recovery paths so users do not bypass controls."
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "5G and smartphones enable branchless real-time finance",
+    "Cloud gives elasticity but needs compliance and resilience",
+    "ML detects fraud by flagging anomalies",
+    "APIs turn banks into platforms for open banking",
+    "Cyber-security rests on the CIA triad and strong controls"
+   ]
+  }
+ ]
+}

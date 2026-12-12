@@ -1,0 +1,368 @@
+{
+ "id": "5-regulatory-and-compliance",
+ "title": "5. Regulatory and Compliance",
+ "subtitle": "FinTech regulation, RegTech, RBI sandbox, AML, KYC, data protection and tax for AY 2026-27",
+ "subject": "FinTech",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Describe the FinTech regulatory framework",
+    "Explain RegTech and SupTech",
+    "Discuss inclusion and adoption challenges",
+    "Explain the RBI role and sandbox",
+    "Apply AML, KYC, data protection and AY 2026-27 tax rules"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Who regulates FinTech in India",
+   "head": [
+    "Regulator",
+    "Domain"
+   ],
+   "rows": [
+    [
+     "RBI",
+     "Banking, payments, NBFCs, digital lending"
+    ],
+    [
+     "SEBI",
+     "Securities, advisers, mutual funds"
+    ],
+    [
+     "IRDAI",
+     "Insurance and InsurTech"
+    ],
+    [
+     "PFRDA",
+     "Pension schemes"
+    ],
+    [
+     "IFSCA",
+     "Financial services in GIFT City"
+    ],
+    [
+     "MeitY and CERT-In",
+     "Cyber-security and data"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Regulatory approaches",
+   "cards": [
+    [
+     "Same risk, same rule",
+     "Similar activities face similar regulation."
+    ],
+    [
+     "Activity-based",
+     "Regulate what is done."
+    ],
+    [
+     "Entity-based",
+     "Regulate who does it."
+    ],
+    [
+     "Principles-based",
+     "Outcome-focused norms."
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "One regulator?",
+   "q": "Should one regulator oversee all FinTech activity? Give one argument for and one against.",
+   "a": "For: avoids overlaps and gaps in oversight. Against: FinTechs span payments, securities and insurance with different risks and expertise; a single body may lose sector depth. Many systems use coordination councils instead."
+  },
+  {
+   "type": "flow",
+   "title": "RegTech workflow",
+   "steps": [
+    [
+     "Capture data",
+     "All systems"
+    ],
+    [
+     "Monitor in real time",
+     "Rules and AI"
+    ],
+    [
+     "Raise alerts",
+     "Suspicious activity"
+    ],
+    [
+     "Report automatically",
+     "STR, CTR"
+    ],
+    [
+     "Supervisors review",
+     "SupTech"
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Dimensions of financial inclusion",
+   "items": [
+    "Access: can people open accounts and reach services?",
+    "Usage: do they actually use them?",
+    "Quality: are services affordable and fair?",
+    "Welfare impact: do they build resilience?"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Challenges in FinTech regulation",
+   "cols": [
+    [
+     "Regulatory",
+     [
+      "Technology outpaces law",
+      "Overlapping regulators",
+      "Cross-border activity",
+      "Data and cyber risk"
+     ]
+    ],
+    [
+     "Adoption",
+     [
+      "Digital divide",
+      "Low trust and awareness",
+      "Language barriers",
+      "Fraud erodes confidence"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Roles of the RBI",
+   "cards": [
+    [
+     "Monetary policy",
+     "Repo rate and liquidity."
+    ],
+    [
+     "Currency",
+     "Issues banknotes; pilots the digital rupee."
+    ],
+    [
+     "Payment systems",
+     "Authorises under the PSS Act, 2007."
+    ],
+    [
+     "Supervision",
+     "Banks and NBFCs."
+    ],
+    [
+     "Banker",
+     "To government and banks."
+    ],
+    [
+     "Consumer protection",
+     "Integrated Ombudsman Scheme."
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "RBI Regulatory Sandbox (2019)",
+   "steps": [
+    [
+     "Apply",
+     "Under a theme"
+    ],
+    [
+     "Evaluate",
+     "Eligibility"
+    ],
+    [
+     "Test live",
+     "Small scale, safeguards"
+    ],
+    [
+     "Assess results",
+     "Agreed metrics"
+    ],
+    [
+     "Exit",
+     "Scale up or stop"
+    ]
+   ],
+   "foot": "A sandbox is controlled testing, not a permanent exemption."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "The RBI Regulatory Sandbox is best described as...",
+   "opts": [
+    "A permanent exemption from rules",
+    "Controlled live testing with safeguards",
+    "A new bank licence",
+    "A tax scheme"
+   ],
+   "ans": 1,
+   "exp": "It allows limited-scale testing under supervision."
+  },
+  {
+   "type": "flow",
+   "title": "Stages of money laundering",
+   "steps": [
+    [
+     "Placement",
+     "Illegal cash enters the system"
+    ],
+    [
+     "Layering",
+     "Many transfers hide the trail"
+    ],
+    [
+     "Integration",
+     "Money looks legitimate"
+    ]
+   ],
+   "foot": "Reporting entities file STRs with FIU-IND under the PMLA, 2002."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Suspicious transaction reports are filed with...",
+   "opts": [
+    "NPCI",
+    "FIU-IND",
+    "UIDAI",
+    "SEBI"
+   ],
+   "ans": 1,
+   "exp": "FIU-IND receives STRs and other reports under PMLA."
+  },
+  {
+   "type": "cards",
+   "title": "Elements of KYC",
+   "cards": [
+    [
+     "Identification",
+     "Verify identity and address."
+    ],
+    [
+     "Due diligence",
+     "Understand the customer and source of funds."
+    ],
+    [
+     "Enhanced checks",
+     "For high-risk customers and PEPs."
+    ],
+    [
+     "Beneficial owner",
+     "Person who ultimately controls an entity."
+    ],
+    [
+     "Periodic updation",
+     "Refresh records by risk."
+    ],
+    [
+     "CKYC and V-CIP",
+     "Shared records and video verification."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "DPDP Act, 2023: key concepts",
+   "head": [
+    "Concept",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Data principal",
+     "The individual the data relates to"
+    ],
+    [
+     "Data fiduciary",
+     "Entity deciding purpose and means of processing"
+    ],
+    [
+     "Consent manager",
+     "Registered entity to give, manage and withdraw consent"
+    ],
+    [
+     "Purpose limitation",
+     "Use data only for the stated purpose"
+    ],
+    [
+     "Data minimisation",
+     "Collect only what is needed"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Under the DPDP Act, 2023, who is the \"data principal\"?",
+   "opts": [
+    "The company processing data",
+    "The individual whose data it is",
+    "The regulator",
+    "The cloud provider"
+   ],
+   "ans": 1,
+   "exp": "The data principal is the individual to whom the personal data relates."
+  },
+  {
+   "type": "table",
+   "title": "Tax issues: Assessment Year 2026-27",
+   "head": [
+    "Issue",
+    "Position"
+   ],
+   "rows": [
+    [
+     "VDA income",
+     "Flat 30% under Sec 115BBH plus surcharge and cess"
+    ],
+    [
+     "VDA loss",
+     "No set-off against other income"
+    ],
+    [
+     "TDS on VDA transfer",
+     "1% under Sec 194S"
+    ],
+    [
+     "Reporting",
+     "Schedule VDA in the return"
+    ],
+    [
+     "GST on FinTech fees",
+     "18%"
+    ],
+    [
+     "Next law",
+     "Income-tax Act, 2025 from 1 April 2026 uses a single Tax Year"
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "KYC: barrier or enabler?",
+   "q": "Can KYC be both a barrier and an enabler of financial inclusion? Explain.",
+   "a": "Heavy paperwork excludes people without documents, but eKYC, V-CIP and simplified KYC for small accounts lower the barrier. Risk-based KYC keeps controls without shutting people out."
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "Several regulators share FinTech oversight",
+    "RegTech and SupTech automate compliance and supervision",
+    "The RBI sandbox enables safe controlled testing",
+    "AML and KYC protect the system and must be risk-based",
+    "DPDP Act, 2023 sets consent-based data rules",
+    "AY 2026-27: VDA gains 30%, TDS 1%, no loss set-off"
+   ]
+  }
+ ]
+}

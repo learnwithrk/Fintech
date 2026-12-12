@@ -1,0 +1,361 @@
+{
+ "id": "3-innovation-and-disruption",
+ "title": "3. Innovation and Disruption",
+ "subtitle": "Wealth management, robo advisors, DeFi, big data, cryptocurrency, blockchain and VDA tax for AY 2026-27",
+ "subject": "FinTech",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Describe the wealth management process",
+    "Explain robo advisors and their limits",
+    "Understand DeFi, big data and analytics",
+    "Trace cryptocurrency evolution",
+    "Explain blockchain and its framework",
+    "Apply AY 2026-27 VDA tax rules"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Wealth management process",
+   "steps": [
+    [
+     "Profile the client",
+     "Risk and needs"
+    ],
+    [
+     "Set goals",
+     "Education, retirement"
+    ],
+    [
+     "Allocate assets",
+     "Equity, debt, gold"
+    ],
+    [
+     "Implement",
+     "Funds or stocks"
+    ],
+    [
+     "Monitor and rebalance",
+     "Restore target mix"
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Risk tolerance vs capacity",
+   "q": "Why might an investor's comfort with risk differ from their ability to bear losses?",
+   "a": "Tolerance is emotional comfort with losses; capacity is financial ability (income, dependants, liabilities). A young but heavily indebted person may be willing but unable to take risk. Advice should respect the lower of the two."
+  },
+  {
+   "type": "bullets",
+   "title": "Advantages of technology",
+   "items": [
+    "Lower cost through direct plans and automation",
+    "Convenience: invest from a phone",
+    "Transparency of portfolio and costs",
+    "Personalised goal-based plans",
+    "Scalability to millions of users"
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Interfaces behind an investment app",
+   "steps": [
+    [
+     "Investor app",
+     "Groww, Zerodha"
+    ],
+    [
+     "API layer",
+     "Secure exchange"
+    ],
+    [
+     "Broker or AMC",
+     "Orders"
+    ],
+    [
+     "Exchange and depository",
+     "NSE, BSE, NSDL, CDSL"
+    ],
+    [
+     "Bank",
+     "Settlement"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Robo advisor vs human advisor",
+   "cols": [
+    [
+     "Robo advisor",
+     [
+      "Low cost",
+      "24x7 availability",
+      "Rule-based personalisation",
+      "Weak on complex needs"
+     ]
+    ],
+    [
+     "Human advisor",
+     [
+      "Higher fees",
+      "By appointment",
+      "Deep personal understanding",
+      "Behavioural coaching"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Robo advisors are regulated in India under which framework when they give advice?",
+   "opts": [
+    "SEBI Investment Advisers Regulations, 2013",
+    "Companies Act",
+    "PSS Act",
+    "No regulation applies"
+   ],
+   "ans": 0,
+   "exp": "Advice must follow SEBI's Investment Advisers Regulations, 2013."
+  },
+  {
+   "type": "cards",
+   "title": "DeFi building blocks",
+   "cards": [
+    [
+     "Smart contract",
+     "Self-executing code on a blockchain."
+    ],
+    [
+     "DEX",
+     "Peer-to-peer trading from wallets, e.g. Uniswap."
+    ],
+    [
+     "Stablecoin",
+     "Token designed to hold a stable value."
+    ],
+    [
+     "Liquidity pool",
+     "Pooled tokens that enable automated trades."
+    ],
+    [
+     "Oracle",
+     "Feeds external data to smart contracts."
+    ],
+    [
+     "Lending protocol",
+     "Borrow against crypto collateral."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CeFi vs DeFi",
+   "head": [
+    "Aspect",
+    "CeFi",
+    "DeFi"
+   ],
+   "rows": [
+    [
+     "Intermediary",
+     "Bank, broker, exchange",
+     "Smart contracts"
+    ],
+    [
+     "Custody",
+     "Institution holds assets",
+     "User holds keys"
+    ],
+    [
+     "Recourse",
+     "Complaints and legal remedies",
+     "Limited"
+    ],
+    [
+     "Regulation",
+     "Licensed and supervised",
+     "Evolving"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "The 5 Vs of big data",
+   "cards": [
+    [
+     "Volume",
+     "Huge amounts of data."
+    ],
+    [
+     "Velocity",
+     "Real-time streams."
+    ],
+    [
+     "Variety",
+     "Text, images, transactions."
+    ],
+    [
+     "Veracity",
+     "Accuracy and trustworthiness."
+    ],
+    [
+     "Value",
+     "Insight that drives decisions."
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Evolution of cryptocurrency",
+   "steps": [
+    [
+     "2008-09",
+     "Bitcoin paper and network"
+    ],
+    [
+     "2015",
+     "Ethereum adds smart contracts"
+    ],
+    [
+     "2017-18",
+     "ICO boom and bust"
+    ],
+    [
+     "2020 onwards",
+     "DeFi, NFTs, stablecoins, CBDC pilots"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "How a blockchain transaction settles",
+   "steps": [
+    [
+     "Transaction created",
+     "Signed with private key"
+    ],
+    [
+     "Broadcast",
+     "Nodes receive it"
+    ],
+    [
+     "Validated by consensus",
+     "PoW or PoS"
+    ],
+    [
+     "Added to a block",
+     "Hashed and linked"
+    ],
+    [
+     "Chain updated",
+     "Permanent record"
+    ]
+   ],
+   "foot": "Changing one block would break every later block, which gives immutability."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "What gives a blockchain its immutability?",
+   "opts": [
+    "Passwords",
+    "Hash links between blocks",
+    "Bank guarantees",
+    "Paper records"
+   ],
+   "ans": 1,
+   "exp": "Each block holds the hash of the previous one, so tampering breaks the chain."
+  },
+  {
+   "type": "compare",
+   "title": "Proof of Work vs Proof of Stake",
+   "cols": [
+    [
+     "Proof of Work",
+     [
+      "Nodes solve computational puzzles",
+      "Secure but energy-intensive",
+      "Used by Bitcoin"
+     ]
+    ],
+    [
+     "Proof of Stake",
+     [
+      "Validators chosen by tokens staked",
+      "Far less energy",
+      "Used by many newer chains"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "VDA tax: Assessment Year 2026-27",
+   "head": [
+    "Issue",
+    "Position"
+   ],
+   "rows": [
+    [
+     "Income from transfer of VDA",
+     "Flat 30% under Sec 115BBH plus surcharge and cess"
+    ],
+    [
+     "Deductions",
+     "Only cost of acquisition"
+    ],
+    [
+     "Loss on VDA",
+     "No set-off against other income"
+    ],
+    [
+     "TDS",
+     "1% under Sec 194S"
+    ],
+    [
+     "ITR reporting",
+     "Schedule VDA"
+    ],
+    [
+     "Legal tender",
+     "Crypto is not legal tender in India"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "For AY 2026-27, TDS on transfer of a VDA is deducted under which section?",
+   "opts": [
+    "Section 80C",
+    "Section 194S",
+    "Section 10(10D)",
+    "Section 44AD"
+   ],
+   "ans": 1,
+   "exp": "Section 194S provides 1% TDS on transfer of virtual digital assets."
+  },
+  {
+   "type": "think",
+   "title": "Disruption or sustaining?",
+   "q": "Is robo advice a disruptive innovation for wealth managers or a sustaining one? Argue both views.",
+   "a": "Disruptive: it serves small investors that human advisers ignore at far lower cost and improves over time. Sustaining: advisers can adopt it to serve more clients. Judge by who adopts it and whom it serves first."
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "Wealth management: profile, goals, allocate, implement, rebalance",
+    "Robo advice scales but struggles with complexity",
+    "DeFi and crypto bring innovation and high risk",
+    "Blockchain uses hash-linked blocks and consensus",
+    "VDA gains: 30% tax, 1% TDS, no loss set-off (AY 2026-27)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "id": "2-digital-economy",
+ "title": "2. Digital Economy",
+ "subtitle": "India Stack, eKYC, payments, digital lending, microfinance, crowdfunding and DigiLocker",
+ "subject": "FinTech",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Explain the layers of India Stack",
+    "Describe Aadhaar eKYC and digital signatures",
+    "Compare payment modes",
+    "Classify digital lending and RBI safeguards",
+    "Evaluate microfinance, crowdfunding and DigiLocker"
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Why public rails?",
+   "q": "Why did India build shared identity and payment rails instead of letting each bank build its own?",
+   "a": "Shared rails avoid duplication, ensure interoperability, lower cost and let many firms compete on top of the same infrastructure, which widens access."
+  },
+  {
+   "type": "cards",
+   "title": "India Stack: four layers",
+   "cards": [
+    [
+     "Presence-less",
+     "Aadhaar authentication proves identity remotely."
+    ],
+    [
+     "Paperless",
+     "eKYC, eSign and DigiLocker replace photocopies."
+    ],
+    [
+     "Cashless",
+     "UPI gives instant interoperable payments."
+    ],
+    [
+     "Consent",
+     "Account Aggregators share data only with permission."
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Aadhaar eKYC process",
+   "steps": [
+    [
+     "Customer gives Aadhaar number",
+     "Request"
+    ],
+    [
+     "Customer consents",
+     "Permission"
+    ],
+    [
+     "OTP or biometric to UIDAI",
+     "Authentication"
+    ],
+    [
+     "UIDAI returns verified details",
+     "Name, address, photo"
+    ],
+    [
+     "Institution opens account",
+     "No paper"
+    ]
+   ],
+   "foot": "A Demat account can be opened in minutes."
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Which India Stack layer does DigiLocker belong to?",
+   "opts": [
+    "Cashless",
+    "Paperless",
+    "Consent",
+    "Presence-less"
+   ],
+   "ans": 1,
+   "exp": "DigiLocker replaces paper documents, so it is part of the paperless layer."
+  },
+  {
+   "type": "compare",
+   "title": "Digital Signature Certificate vs Aadhaar eSign",
+   "cols": [
+    [
+     "DSC",
+     [
+      "Issued by a Certifying Authority",
+      "USB token or file",
+      "Valid for years",
+      "Used for MCA filings, e-tenders"
+     ]
+    ],
+    [
+     "Aadhaar eSign",
+     [
+      "Aadhaar-authenticated online signing",
+      "No token needed",
+      "Single document or session",
+      "Used for loans and account forms"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Digital payment modes",
+   "head": [
+    "Mode",
+    "Key feature"
+   ],
+   "rows": [
+    [
+     "UPI",
+     "Instant 24x7, VPA or QR based"
+    ],
+    [
+     "IMPS",
+     "Immediate interbank transfer"
+    ],
+    [
+     "NEFT",
+     "Settled in batches"
+    ],
+    [
+     "RTGS",
+     "Real-time gross settlement for large values"
+    ],
+    [
+     "AePS",
+     "Aadhaar plus biometrics at micro-ATMs"
+    ],
+    [
+     "FASTag",
+     "RFID toll payments"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Anatomy of a UPI payment",
+   "steps": [
+    [
+     "Payer enters VPA or scans QR",
+     "App"
+    ],
+    [
+     "Payer authenticates with PIN",
+     "Two factors"
+    ],
+    [
+     "NPCI switch resolves payee bank",
+     "Routing"
+    ],
+    [
+     "Banks debit and credit",
+     "Settlement"
+    ],
+    [
+     "Confirmation to both",
+     "Seconds"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "Why has UPI succeeded?",
+   "opts": [
+    "It is restricted to one bank",
+    "Interoperable, real-time and low cost",
+    "It needs a card machine",
+    "It works only on cash"
+   ],
+   "ans": 1,
+   "exp": "Interoperability, real-time settlement and low cost drove adoption."
+  },
+  {
+   "type": "flow",
+   "title": "How digital lenders decide",
+   "steps": [
+    [
+     "Collect alternate data",
+     "Bills, GST, bank data"
+    ],
+    [
+     "Score the borrower",
+     "Algorithms"
+    ],
+    [
+     "Instant decision",
+     "Minutes"
+    ],
+    [
+     "Direct disbursal",
+     "To borrower account"
+    ],
+    [
+     "Digital repayment",
+     "UPI or e-mandate"
+    ]
+   ],
+   "foot": "Faster credit for first-time borrowers, but fairness and privacy need safeguards."
+  },
+  {
+   "type": "cards",
+   "title": "Types of digital lending",
+   "cards": [
+    [
+     "Peer-to-peer",
+     "NBFC-P2P platforms link lenders and borrowers."
+    ],
+    [
+     "Marketplace",
+     "Compare offers from several lenders."
+    ],
+    [
+     "Invoice financing (TReDS)",
+     "MSMEs sell receivables at a discount."
+    ],
+    [
+     "Buy Now Pay Later",
+     "Short-term credit at checkout."
+    ],
+    [
+     "Salary advance",
+     "Early access to earned wages."
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "RBI safeguards in digital lending",
+   "items": [
+    "Direct disbursal to the borrower's bank account",
+    "Key Fact Statement with cost and APR",
+    "Lending service providers work with regulated entities",
+    "Grievance officer for complaints",
+    "Check the latest RBI directions"
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Microfinance vs crowdfunding",
+   "cols": [
+    [
+     "Microfinance",
+     [
+      "Small loans for low-income groups",
+      "SHGs of 10 to 20 members",
+      "NABARD SHG-Bank Linkage",
+      "Grameen model"
+     ]
+    ],
+    [
+     "Crowdfunding",
+     [
+      "Many people fund one project",
+      "Reward, donation, equity or debt",
+      "Platforms like Ketto",
+      "Rules differ by model"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Account Aggregator data flow",
+   "steps": [
+    [
+     "Lender sends request",
+     "Consent request"
+    ],
+    [
+     "Customer approves",
+     "In AA app"
+    ],
+    [
+     "AA passes consent to provider",
+     "Data-blind"
+    ],
+    [
+     "Provider shares encrypted data",
+     "Direct"
+    ],
+    [
+     "Lender decides",
+     "No paper"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check your understanding",
+   "q": "What does it mean that an Account Aggregator is \"data-blind\"?",
+   "opts": [
+    "It cannot send data",
+    "It passes encrypted data without reading it",
+    "It stores all data",
+    "It needs no consent"
+   ],
+   "ans": 1,
+   "exp": "The AA moves encrypted data between provider and user without viewing it."
+  },
+  {
+   "type": "compare",
+   "title": "Case: DigiLocker",
+   "cols": [
+    [
+     "Impact",
+     [
+      "Verified documents in the cloud",
+      "Issuers push certificates directly",
+      "Instant sharing with banks and employers",
+      "Legal validity under IT rules"
+     ]
+    ],
+    [
+     "Issues",
+     [
+      "Digital literacy gaps",
+      "Connectivity in rural areas",
+      "Uneven issuer coverage",
+      "Privacy and consent concerns"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Reaching people without smartphones",
+   "q": "How can DigiLocker benefits reach people without smartphones?",
+   "a": "Through assisted kiosks and business correspondents, vernacular interfaces, USSD or voice channels, and training. Consent must stay with the individual even in assisted use."
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "India Stack: identity, paperless records, payments, consent",
+    "eKYC and eSign cut onboarding from days to minutes",
+    "UPI succeeded through interoperability and low cost",
+    "Digital lending needs data, speed and safeguards",
+    "DigiLocker shows both promise and limits of public infrastructure"
+   ]
+  }
+ ]
+}
