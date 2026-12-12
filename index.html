@@ -28,6 +28,11 @@
       <div class="empty-note">Loading quizzes…</div>
     </div>
 
+    <div class="section-head"><h2>Interactive presentations</h2><div class="rule"></div></div>
+    <div id="interList" class="quiz-list">
+      <div class="empty-note">Loading presentations…</div>
+    </div>
+
     <div class="section-head"><h2>Reading material</h2><div class="rule"></div></div>
     <div id="readList" class="quiz-list">
       <div class="empty-note">Loading modules…</div>
@@ -70,6 +75,31 @@ QuizApp.renderTopbar();
     `).join("");
   } catch (e) {
     listEl.innerHTML = `<div class="empty-note">Couldn't load the quiz list (${QuizApp.escapeHtml(e.message)}).</div>`;
+  }
+})();
+
+(async function loadInteractive() {
+  const listEl = document.getElementById("interList");
+  try {
+    const manifest = await (await fetch("interactive/manifest.json")).json();
+    if (!manifest.length) {
+      listEl.innerHTML = `<div class="empty-note">No presentations published yet — check back soon.</div>`;
+      return;
+    }
+    listEl.innerHTML = manifest.map((r) => `
+      <div class="quiz-card">
+        <div class="num">${QuizApp.escapeHtml((r.title.match(/^[\d.]+/) || [""])[0] || "—")}</div>
+        <div class="body">
+          <h3>${QuizApp.escapeHtml(r.title)}</h3>
+          <div class="meta">${r.subject ? QuizApp.escapeHtml(r.subject) + " · " : ""}${r.slideCount} slides · ${r.quizCount} mini quizzes</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="interactive.html?id=${encodeURIComponent(r.id)}">Open</a>
+        </div>
+      </div>
+    `).join("");
+  } catch (e) {
+    listEl.innerHTML = `<div class="empty-note">Couldn't load the presentation list (${QuizApp.escapeHtml(e.message)}).</div>`;
   }
 })();
 
