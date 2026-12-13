@@ -1,0 +1,197 @@
+{
+ "id": "2-digital-economy",
+ "title": "2. Digital Economy",
+ "subject": "FinTech",
+ "dialogues": [
+  {
+   "title": "Why public rails?",
+   "scenario": "Every bank could have built its own identity and payment network. India chose shared infrastructure.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is India Stack and what problem does each layer solve?",
+     "hint": "Recall presence-less, paperless, cashless and consent.",
+     "guide": "Identity without presence, documents without paper, payments without cash and data sharing with consent."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about competition when infrastructure is shared?",
+     "hint": "Think about where firms compete.",
+     "guide": "That competition disappears. In fact firms compete on services built over common rails, which lowers entry barriers."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How might a large bank and a small start-up view shared rails differently?",
+     "hint": "Consider costs and control.",
+     "guide": "The start-up gains access it could never build; the bank may lose a proprietary advantage but gains scale and lower costs."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What risks arise from relying on a few public platforms?",
+     "hint": "Think of outages, governance and privacy.",
+     "guide": "Concentration risk, outage impact, governance and neutrality questions, and the privacy stakes of identity linkages. Resilience and clear safeguards are essential."
+    }
+   ],
+   "insight": "Shared public rails lower cost and widen competition, but they must be resilient, neutral and privacy-respecting.",
+   "misconception": "Thinking public infrastructure removes private innovation.",
+   "tip": "Ask students to compare with a country where each bank built its own system.",
+   "read": "s2"
+  },
+  {
+   "title": "Convenience versus privacy in eKYC",
+   "scenario": "A customer completes Aadhaar OTP eKYC in minutes but wonders what data was shared.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What data does the institution receive in eKYC and with whose permission?",
+     "hint": "Think of consent and the data returned.",
+     "guide": "Verified name, address, date of birth and photo, with the customer's consent through OTP or biometric authentication."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "What benefits does the customer and the system gain?",
+     "hint": "Think of time, cost and fraud.",
+     "guide": "Minutes instead of days, no paper, lower cost for the institution and better quality of verified identity."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about the customer's understanding of consent?",
+     "hint": "Consider how many people read the screen.",
+     "guide": "That an OTP means informed consent. In practice people may not understand what is shared or for how long, so clear explanations matter."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What safeguards would make the process both convenient and privacy-protective?",
+     "hint": "Think of Virtual ID, masking, purpose limits.",
+     "guide": "Virtual ID or masked Aadhaar, limiting data to what is needed, clear purpose statements, secure storage and penalties for misuse, in line with data protection law."
+    }
+   ],
+   "insight": "eKYC is convenient and secure only if consent is informed and data use is limited.",
+   "misconception": "Assuming that speed makes the process safe by default.",
+   "tip": "Show a consent screen and ask students what each line really permits.",
+   "read": "s3"
+  },
+  {
+   "title": "Why did UPI beat wallets and cards?",
+   "scenario": "Wallets, cards and bank transfers existed before UPI, yet UPI became the default for small payments.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does interoperability mean in UPI?",
+     "hint": "Think of paying between different apps and banks.",
+     "guide": "Any UPI app can pay any bank account, so users and merchants are not locked into one provider."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Which design features explain adoption?",
+     "hint": "Consider cost, speed, setup and security.",
+     "guide": "Real-time settlement, zero or low cost to users, QR and virtual address, device plus PIN security and a base of bank accounts."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How would a wallet company and a bank each see UPI?",
+     "hint": "Think about customer ownership.",
+     "guide": "Wallets lost a closed ecosystem; banks gained volume but lost payment fees. Both had to adapt."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What problem of sustainability does free-to-user payment create, and how could it be handled?",
+     "hint": "Think about who pays for security and capacity.",
+     "guide": "Costs of capacity, fraud control and support must be funded; options include selective fees, incentives, value-added services or public support. Policy balances inclusion and sustainability."
+    }
+   ],
+   "insight": "Interoperability, low cost and real-time settlement on public rails drove UPI adoption; funding the system remains a policy question.",
+   "misconception": "Thinking that UPI is just another wallet.",
+   "tip": "Have students list their last five payments and the mode used.",
+   "read": "s5"
+  },
+  {
+   "title": "Should lenders use alternate data?",
+   "scenario": "A first-time borrower with no credit history applies for a small loan through an app.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is alternate data, and what examples might a digital lender use?",
+     "hint": "Think of bills, GST and bank statements.",
+     "guide": "Information beyond bureau scores, such as bank statements via Account Aggregator, GST returns, utility payments and device or usage data."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "How could such data improve credit decisions?",
+     "hint": "Consider thin-file borrowers.",
+     "guide": "It reveals cash flows and payment discipline for people without a bureau record, widening access and improving risk assessment."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Evaluate",
+     "q": "What concerns would the borrower, lender and regulator each raise?",
+     "hint": "Consider privacy, accuracy and fairness.",
+     "guide": "Borrower: privacy and unfair rejection. Lender: data quality and cost. Regulator: consent, explainability, non-discrimination and fair recovery."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Design three rules for responsible use of alternate data.",
+     "hint": "Think of consent, purpose and explanation.",
+     "guide": "Use data only with informed consent and for stated purposes; explain main reasons for rejection or pricing; test models for bias and review outcomes regularly."
+    }
+   ],
+   "insight": "Alternate data can widen credit access if used with consent, fairness and transparency.",
+   "misconception": "Assuming more data always means fairer decisions.",
+   "tip": "Run a mock credit committee where students approve or reject sample profiles.",
+   "read": "s6"
+  },
+  {
+   "title": "Is clicking \"approve\" real consent?",
+   "scenario": "A borrower sees an Account Aggregator screen asking to share six months of bank statements.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does the consent artifact in the Account Aggregator framework record?",
+     "hint": "Think of what, why and how long.",
+     "guide": "Which data, for what purpose, for how long, and who may access it; the consent can be revoked."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What do we assume about the borrower's understanding?",
+     "hint": "Consider reading habits and urgency.",
+     "guide": "That approval equals understanding. A borrower in a hurry may approve without reading, so interface design and plain language are crucial."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How do the lender, the AA and the customer see data-blind routing?",
+     "hint": "The AA passes encrypted data without reading it.",
+     "guide": "The AA cannot misuse data it cannot see; the lender gets reliable data; the customer keeps control, provided consent is genuine."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "How would you redesign the screen to improve understanding?",
+     "hint": "Think of language, examples and defaults.",
+     "guide": "Short plain-language purpose, a visible duration, examples of what is shared, vernacular options and an easy path to revoke consent."
+    }
+   ],
+   "insight": "Consent is meaningful only when people understand it and can withdraw it easily.",
+   "misconception": "Believing a legal tick-box guarantees informed consent.",
+   "tip": "Have students rewrite a consent notice in plain language.",
+   "read": "s9"
+  }
+ ]
+}

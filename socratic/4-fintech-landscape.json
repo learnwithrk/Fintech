@@ -1,0 +1,197 @@
+{
+ "id": "4-fintech-landscape",
+ "title": "4. FinTech Landscape",
+ "subject": "FinTech",
+ "dialogues": [
+  {
+   "title": "Does 5G change finance or just speed?",
+   "scenario": "A bank says 5G will transform its services; a sceptic says it only makes the same apps faster.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Which features of 5G are relevant to finance?",
+     "hint": "Think of latency, slicing and devices.",
+     "guide": "Ultra-low latency, high bandwidth, network slicing and massive device connectivity."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Give an example where low latency changes what is possible.",
+     "hint": "Think of trading or fraud checks.",
+     "guide": "Real-time risk checks during payment, faster trading and smooth video-based services."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Evaluate",
+     "q": "What does the sceptic get right?",
+     "hint": "Consider coverage and uneven adoption.",
+     "guide": "Coverage is uneven, devices must support it and many benefits depend on application design; faster networks alone do not ensure inclusion."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "How should a FinTech design for both 4G and 5G users?",
+     "hint": "Think of graceful enhancement.",
+     "guide": "Make core functions work well on 4G and add richer features where 5G is available."
+    }
+   ],
+   "insight": "5G is an enabler; value depends on application design and inclusion.",
+   "misconception": "Assuming faster networks alone transform services.",
+   "tip": "Ask students which service would gain most from low latency.",
+   "read": "s2"
+  },
+  {
+   "title": "Cloud: who is responsible when data leaks?",
+   "scenario": "A lender stores customer data on a public cloud and a misconfigured storage bucket exposes it.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does the shared responsibility model say?",
+     "hint": "Provider and customer have different duties.",
+     "guide": "The provider secures the underlying infrastructure; the customer secures its configuration, data and access controls."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What do we assume about outsourcing accountability?",
+     "hint": "Think of regulation.",
+     "guide": "That outsourcing transfers responsibility. Regulated entities remain accountable to the regulator for outsourced functions."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Which controls could have prevented the leak?",
+     "hint": "Consider configuration and monitoring.",
+     "guide": "Secure default configuration, access reviews, encryption, monitoring and regular audits."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What concentration risks arise if many firms use the same provider?",
+     "hint": "Think of outages.",
+     "guide": "A single outage or breach could affect many institutions; exit plans, multi-region design and concentration limits help."
+    }
+   ],
+   "insight": "Cloud security is a shared task; accountability to customers and regulators stays with the firm.",
+   "misconception": "Believing that moving to the cloud moves the responsibility too.",
+   "tip": "Walk through a misconfiguration incident.",
+   "read": "s5"
+  },
+  {
+   "title": "How should a fraud model decide?",
+   "scenario": "A bank's model blocks a genuine high-value payment, and a customer complains.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What are false positives and false negatives?",
+     "hint": "Think of wrongly blocked and wrongly allowed.",
+     "guide": "A false positive blocks a genuine transaction; a false negative lets fraud pass."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about the cost of each error?",
+     "hint": "Consider the customer and the bank.",
+     "guide": "That all errors cost the same. A false negative causes direct loss; a false positive harms trust and sales."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Suggest a tiered response.",
+     "hint": "Not all alerts need blocking.",
+     "guide": "Low risk pass; medium risk trigger extra authentication; high risk hold for manual review."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "How can the bank explain decisions to customers and regulators?",
+     "hint": "Think of explainability.",
+     "guide": "Keep reason codes, provide human review and appeal, and document models and thresholds."
+    }
+   ],
+   "insight": "Fraud detection balances catching fraud with customer convenience, using tiered, explainable responses.",
+   "misconception": "Assuming a more sensitive model is always better.",
+   "tip": "Give students sample alerts and have them assign tiers.",
+   "read": "s8"
+  },
+  {
+   "title": "Open APIs: opportunity or attack surface?",
+   "scenario": "A bank opens APIs to partners to speed innovation, and a security officer worries.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is an API and why does it matter for banks?",
+     "hint": "A defined way for systems to talk.",
+     "guide": "A secure interface to request data or services, allowing partners to integrate without access to core systems."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How would the product team and the security officer see it?",
+     "hint": "Consider speed and risk.",
+     "guide": "Product: faster integration and new revenue. Security: a larger attack surface needing strong controls."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Which controls would reduce the risk?",
+     "hint": "Think of authentication and monitoring.",
+     "guide": "OAuth authorisation, TLS encryption, gateway rate limits, consent logging and continuous monitoring."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Write a three-point policy for onboarding a new API partner.",
+     "hint": "Due diligence, testing, monitoring.",
+     "guide": "Vet the partner, test in a sandbox before going live, and monitor usage with the right to suspend access."
+    }
+   ],
+   "insight": "APIs create value and risk; governance and security must grow together.",
+   "misconception": "Treating APIs as purely technical.",
+   "tip": "Ask students to onboard a mock partner.",
+   "read": "s9"
+  },
+  {
+   "title": "Security versus convenience",
+   "scenario": "A payments app adds more verification steps after a fraud wave and users complain.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What are the goals of the CIA triad?",
+     "hint": "Confidentiality, integrity, availability.",
+     "guide": "Only authorised access, accurate unaltered data and usable systems when needed."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What do we assume about the trade-off between security and convenience?",
+     "hint": "Is it always a trade-off?",
+     "guide": "That more steps mean more security. Poorly designed friction can push users to unsafe workarounds; smart design applies checks by risk."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Suggest risk-based authentication for this app.",
+     "hint": "Add friction only when needed.",
+     "guide": "Low-value, known-device payments pass easily; unusual amounts, new devices or locations trigger extra checks."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "How can design make secure behaviour the easy choice?",
+     "hint": "Think defaults and warnings.",
+     "guide": "Secure defaults, clear warnings at the point of risk, simple recovery paths and education that PINs are for paying only."
+    }
+   ],
+   "insight": "The best security is risk-based and designed so that safe behaviour is also easy.",
+   "misconception": "Believing more steps always means more security.",
+   "tip": "Have students sketch a login flow with tiered checks.",
+   "read": "s10"
+  }
+ ]
+}

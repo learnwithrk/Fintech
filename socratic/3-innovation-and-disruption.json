@@ -1,0 +1,197 @@
+{
+ "id": "3-innovation-and-disruption",
+ "title": "3. Innovation and Disruption",
+ "subject": "FinTech",
+ "dialogues": [
+  {
+   "title": "Risk tolerance versus risk capacity",
+   "scenario": "A young professional is willing to invest aggressively but has an education loan and dependants.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is the difference between risk tolerance and risk capacity?",
+     "hint": "One is feelings and the other is finances.",
+     "guide": "Tolerance is the emotional comfort with losses; capacity is the financial ability to bear them."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "Which should drive asset allocation if they conflict?",
+     "hint": "Think about what happens in a bad year.",
+     "guide": "The lower of the two. A person who is willing but unable to absorb losses can be forced to sell at the worst time."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "What questions would a robo advisor ask to measure each?",
+     "hint": "Think of age, income, dependants, reactions to a fall.",
+     "guide": "Questions on income stability, liabilities, dependants and time horizon for capacity; scenarios on reactions to a market fall for tolerance."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What could go wrong if a platform measures only tolerance?",
+     "hint": "Consider gamified apps.",
+     "guide": "It may push higher-risk products to people who cannot afford losses, causing harm and regulatory concern about suitability."
+    }
+   ],
+   "insight": "Good advice respects both willingness and ability to take risk.",
+   "misconception": "Equating a high risk appetite with suitability for risky products.",
+   "tip": "Give students two profiles and ask them to set allocations.",
+   "read": "s2"
+  },
+  {
+   "title": "Robo or human adviser?",
+   "scenario": "A first-time investor with a small monthly amount chooses between a robo platform and a human adviser.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does a robo advisor actually do?",
+     "hint": "Think of questionnaire, model portfolio and rebalancing.",
+     "guide": "It maps questionnaire answers to a model portfolio, invests and rebalances automatically, usually at low cost."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "What are the strengths of each from the investor's viewpoint?",
+     "hint": "Consider cost, care and complexity.",
+     "guide": "Robo: low cost, discipline, 24x7. Human: understanding of family situations, coaching in panics, complex needs."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Evaluate",
+     "q": "What does regulation add to the picture in India?",
+     "hint": "Think of registration and suitability.",
+     "guide": "Advice must follow SEBI Investment Advisers Regulations: registration, risk profiling, suitability and disclosure."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Design a hybrid model for this investor.",
+     "hint": "Combine low cost with human touchpoints.",
+     "guide": "Algorithmic portfolio and rebalancing, with human check-ins at goal changes and market stress, and transparent fees."
+    }
+   ],
+   "insight": "Robo and human advice are complements; hybrid models capture the strengths of both.",
+   "misconception": "Believing robo advice needs no regulation.",
+   "tip": "Debate: assign robo, human and hybrid positions.",
+   "read": "s4"
+  },
+  {
+   "title": "Can code replace trust? (DeFi)",
+   "scenario": "A user lends crypto through a smart-contract protocol that promises high returns without any bank.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is a smart contract and what does it replace?",
+     "hint": "Think of an intermediary.",
+     "guide": "Self-executing code that performs agreed actions when conditions are met, replacing a broker or clerk."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you trusting when you use DeFi?",
+     "hint": "Consider code, oracles and governance.",
+     "guide": "The code is correct, oracles report accurate data, and developers or governance will behave honestly; bugs or hacks are real risks."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Which risks have no equivalent protection compared with a bank deposit?",
+     "hint": "Think of recourse and insurance.",
+     "guide": "No deposit insurance, limited legal recourse, volatility and liquidation risk, and tax and regulatory uncertainty."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What lessons might traditional finance take from DeFi?",
+     "hint": "Think of transparency and programmability.",
+     "guide": "Transparent rules, automated settlement and programmable features, with safeguards that DeFi lacks."
+    }
+   ],
+   "insight": "DeFi replaces institutional trust with trust in code and design, which carries distinct risks.",
+   "misconception": "Believing \"decentralised\" means \"risk-free\".",
+   "tip": "Ask students to list what could fail in a smart-contract loan.",
+   "read": "s5"
+  },
+  {
+   "title": "What does blockchain really guarantee?",
+   "scenario": "A start-up claims its blockchain makes records \"tamper-proof and always true\".",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does immutability mean in a blockchain?",
+     "hint": "Think of hash links.",
+     "guide": "Recorded data cannot be quietly changed because each block contains the hash of the previous block."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "Does immutability mean the information is true?",
+     "hint": "Consider data entered at the start.",
+     "guide": "No. It means the record cannot be easily altered afterwards; false data entered at the start stays recorded."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Name two limitations of blockchain.",
+     "hint": "Think of scale, energy, privacy.",
+     "guide": "Scalability, energy use in Proof of Work, privacy of public ledgers, governance and legal certainty."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "When is a blockchain not the right tool?",
+     "hint": "Think of trusted central databases.",
+     "guide": "When a trusted authority already keeps a reliable database, a blockchain adds cost without much benefit."
+    }
+   ],
+   "insight": "A blockchain guarantees tamper-resistance of records, not the truth of the data entered.",
+   "misconception": "Treating blockchain as a guarantee of correctness.",
+   "tip": "Ask students to design a blockchain land record and identify where false data could enter.",
+   "read": "s8"
+  },
+  {
+   "title": "Is crypto an investment? Policy and tax",
+   "scenario": "An investor in Coimbatore trades crypto assets and wonders how they are treated for AY 2026-27.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What is the status of crypto in India for AY 2026-27?",
+     "hint": "It is not legal tender and not banned.",
+     "guide": "Not legal tender; permitted to hold and trade, with a specific tax regime for virtual digital assets."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "How is income from transfer taxed and what happens to losses?",
+     "hint": "Recall Section 115BBH and 194S.",
+     "guide": "Flat 30% (plus surcharge and cess) with only cost of acquisition deductible, 1% TDS under Section 194S, and no set-off of losses against other income."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How might the investor, the revenue department and a regulator view this regime?",
+     "hint": "Consider revenue, caution and innovation.",
+     "guide": "Investor: harsh, no loss relief. Revenue: brings activity into the tax net and gives visibility. Regulator: signals caution without endorsing."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "Is the regime fair? State your criteria first.",
+     "hint": "Consider neutrality, simplicity and risk.",
+     "guide": "Define criteria such as equity, simplicity, neutrality and revenue. Reasonable people differ: a flat rate is simple, but no loss set-off penalises active traders."
+    }
+   ],
+   "insight": "For AY 2026-27 VDA income faces 30% tax, 1% TDS and no loss set-off; crypto is neither legal tender nor prohibited.",
+   "misconception": "Believing there is no tax if TDS was deducted.",
+   "tip": "Check the latest Finance Act before class; rules may change.",
+   "read": "s9"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1-fintech-eco-system",
+    "title": "1. FinTech Eco System",
+    "subject": "FinTech",
+    "file": "socratic/1-fintech-eco-system.json",
+    "dialogueCount": 5,
+    "stepCount": 20
+  },
+  {
+    "id": "2-digital-economy",
+    "title": "2. Digital Economy",
+    "subject": "FinTech",
+    "file": "socratic/2-digital-economy.json",
+    "dialogueCount": 5,
+    "stepCount": 20
+  },
+  {
+    "id": "3-innovation-and-disruption",
+    "title": "3. Innovation and Disruption",
+    "subject": "FinTech",
+    "file": "socratic/3-innovation-and-disruption.json",
+    "dialogueCount": 5,
+    "stepCount": 20
+  },
+  {
+    "id": "4-fintech-landscape",
+    "title": "4. FinTech Landscape",
+    "subject": "FinTech",
+    "file": "socratic/4-fintech-landscape.json",
+    "dialogueCount": 5,
+    "stepCount": 20
+  },
+  {
+    "id": "5-regulatory-and-compliance",
+    "title": "5. Regulatory and Compliance",
+    "subject": "FinTech",
+    "file": "socratic/5-regulatory-and-compliance.json",
+    "dialogueCount": 5,
+    "stepCount": 20
+  }
+]

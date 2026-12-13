@@ -1,0 +1,197 @@
+{
+ "id": "1-fintech-eco-system",
+ "title": "1. FinTech Eco System",
+ "subject": "FinTech",
+ "dialogues": [
+  {
+   "title": "What counts as FinTech?",
+   "scenario": "A large bank launches a mobile app, and a tea-stall owner starts accepting UPI QR payments.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Is a bank's mobile app automatically FinTech? What would make you say yes or no?",
+     "hint": "Think about whether anything about the service itself changed, or only the screen it appears on.",
+     "guide": "Not automatically. If the app only puts the old process on a screen it is digital banking. It becomes FinTech when technology changes the business model, product or process, for example instant account-to-account payment instead of cheque or cash."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about the difference between a new channel and a new service?",
+     "hint": "Compare cash deposit at a branch with a UPI payment settled in seconds.",
+     "guide": "A channel changes access; a service changes what is delivered. Many people assume any app is innovation. The test is whether cost, speed, reach or the underlying model has changed in a way that was not possible before."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Which features of UPI show that the delivery of a financial service has changed?",
+     "hint": "Look at settlement time, cost to the merchant, and whether a card machine is needed.",
+     "guide": "Real-time settlement, no card machine, near-zero cost to users, a virtual address instead of account details, and interoperability across banks and apps. These are changes in how payment is delivered, not just where."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "If FinTech is a process of innovation, what happens to the line between a bank and a technology firm?",
+     "hint": "Think of a technology firm that already has customers and data entering finance.",
+     "guide": "The line blurs. Banks become technology users and technology firms become financial providers (TechFin). Regulators must ask what activity is being performed and what risk it creates, not only who performs it."
+    }
+   ],
+   "insight": "FinTech is a process of technology-enabled innovation in how financial services are delivered, not a list of apps.",
+   "misconception": "Believing that any mobile banking app is FinTech.",
+   "tip": "Ask students to name one service they use that is a new channel only and one that is a new service.",
+   "read": "s2"
+  },
+  {
+   "title": "Why did FinTech take off after 2008?",
+   "scenario": "A founder in 2010 is pitching a payments start-up, while a bank executive doubts that customers will leave banks.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Which phase of FinTech are we talking about, and what separates it from the earlier phases?",
+     "hint": "Recall FinTech 1.0, 2.0 and 3.0.",
+     "guide": "FinTech 3.0 (2008 onward). The innovators changed: in 2.0 banks digitised themselves; in 3.0 start-ups and technology firms entered, using smartphones and cloud computing."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "What changed around 2008 that made new entrants viable?",
+     "hint": "Consider trust, talent and devices.",
+     "guide": "The financial crisis reduced trust in banks and released technical talent; smartphones and cheap cloud computing lowered the cost of building services; and regulators began to allow experimentation."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "How would the founder and the bank executive each explain the shift?",
+     "hint": "Think about what each risks and what each can offer.",
+     "guide": "The founder stresses better design, speed and low cost. The executive stresses trust, licences and capital. Both are partly right, which is why many models combine start-up interfaces with licensed bank balance sheets."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What might Indian FinTech look like if smartphones and cheap data had not spread?",
+     "hint": "Think of UPI and eKYC.",
+     "guide": "Growth would be far slower and concentrated in cities; services would rely on feature-phone channels, agents and branches. Public rails help, but they need devices and connectivity to reach scale."
+    }
+   ],
+   "insight": "FinTech 3.0 combined post-crisis distrust, talent, smartphones and cloud with supportive public rails.",
+   "misconception": "Thinking FinTech is new; it began with the telegraph and the ATM.",
+   "tip": "Draw the four phases on the board and ask students to place five familiar technologies.",
+   "read": "s4"
+  },
+  {
+   "title": "Who is responsible when a UPI payment fails?",
+   "scenario": "A customer's account is debited but the merchant says the money has not arrived.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Who are the parties involved in this single payment?",
+     "hint": "List everyone between the customer and the merchant.",
+     "guide": "The customer, the payment app, the payer's bank, the NPCI switch, the payee's bank and the merchant, with the RBI as regulator."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about who is at fault?",
+     "hint": "Consider that failure can occur at any link.",
+     "guide": "People often blame the app they see. The cause could be at the payer bank, the switch, the payee bank or the network. Responsibility depends on where the failure occurred."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Which mechanisms exist to resolve such a case?",
+     "hint": "Think of dispute processes and ombudsman schemes.",
+     "guide": "Automatic reversal timelines under payment-system rules, the bank's grievance process, NPCI dispute handling and the RBI Integrated Ombudsman Scheme."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Evaluate",
+     "q": "From the customer's view and the system's view, what would good ecosystem design look like?",
+     "hint": "Consider speed of resolution and clarity of accountability.",
+     "guide": "For the customer: one place to complain and clear timelines. For the system: shared standards, monitoring and defined responsibilities, so that no party can say it is someone else's problem."
+    }
+   ],
+   "insight": "An ecosystem works only when responsibilities, hand-offs and redress are clearly designed.",
+   "misconception": "Assuming the app you see is the only party responsible.",
+   "tip": "Role-play: students act as customer, app, bank and NPCI and trace the payment.",
+   "read": "s5"
+  },
+  {
+   "title": "Does FinTech include or exclude?",
+   "scenario": "A village in the Nilgiris has patchy network coverage, and many residents have feature phones.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What do we mean by financial inclusion in this village?",
+     "hint": "Think of access, usage and quality.",
+     "guide": "Residents can open accounts, use them regularly for payments and savings, and find services affordable and fair, not just own an account."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "Which FinTech features help, and which need smartphones or good networks?",
+     "hint": "Consider UPI, eKYC and DigiLocker versus feature-phone options.",
+     "guide": "Aadhaar eKYC, assisted agents and USSD-based or voice UPI help. Apps, video KYC and cloud documents need smartphones and data. Design must include assisted channels."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What are you assuming about digital literacy and trust?",
+     "hint": "Think about fraud fears and language.",
+     "guide": "People assume access equals use. Low literacy, language barriers and fear of fraud limit use, so training, vernacular interfaces and trusted local agents matter."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Propose one design change that would make a FinTech service work better here.",
+     "hint": "Think of agents, language or offline modes.",
+     "guide": "For example, business correspondents with micro-ATMs, voice-based vernacular interfaces and offline-capable payments with simple fraud warnings."
+    }
+   ],
+   "insight": "FinTech includes only when access, skills, trust and design are addressed together.",
+   "misconception": "Assuming that technology automatically reaches everyone.",
+   "tip": "Ask groups to design for one excluded user: an elderly farmer, a feature-phone user, a non-literate vendor.",
+   "read": "s7"
+  },
+  {
+   "title": "Kautilya and the treasury in a digital age",
+   "scenario": "A digital wallet company holds customer money and wants to be seen as trustworthy.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What did Kautilya mean by kosha, and why did he treat it as central?",
+     "hint": "Think of the treasury as the base of state capacity.",
+     "guide": "Kosha is the treasury; without it the state cannot pay for defence, administration or welfare, so it must be protected and accounted for."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Which modern FinTech practices protect the equivalent of the kosha?",
+     "hint": "Think of customer funds, audit and cyber-security.",
+     "guide": "Segregation of customer funds, escrow, audit trails, reconciliation, access controls and cyber-security."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "Kautilya listed many ways officials could embezzle funds. What is the modern parallel?",
+     "hint": "Think of detection systems.",
+     "guide": "Fraud analytics, maker-checker controls, transaction monitoring and internal audit, which detect misuse by insiders and outsiders."
+    },
+    {
+     "type": "About the question",
+     "bloom": "Evaluate",
+     "q": "Is it reasonable to use an ancient text to guide modern financial governance? What are the limits?",
+     "hint": "Consider continuity of logic versus differences in law and technology.",
+     "guide": "It is useful as a lens: protect funds, keep records, deter misuse, serve welfare. But compliance rests on modern law, and context and technology differ, so the text guides thinking rather than prescribing rules."
+    }
+   ],
+   "insight": "The logic of treasury protection, audit and welfare in the Arthashastra maps onto custody, audit trails, fraud detection and inclusion.",
+   "misconception": "Treating the analogy as a literal legal rule.",
+   "tip": "Ask students to add one more Arthashastra idea and map it to a FinTech control.",
+   "read": "s9"
+  }
+ ]
+}

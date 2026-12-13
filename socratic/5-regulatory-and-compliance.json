@@ -1,0 +1,197 @@
+{
+ "id": "5-regulatory-and-compliance",
+ "title": "5. Regulatory and Compliance",
+ "subject": "FinTech",
+ "dialogues": [
+  {
+   "title": "One regulator or many?",
+   "scenario": "A super-app offers payments, loans, mutual funds and insurance, and four regulators have a stake.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Which regulator covers which activity in this app?",
+     "hint": "RBI, SEBI, IRDAI.",
+     "guide": "RBI for payments and lending, SEBI for mutual funds and advice, IRDAI for insurance, plus MeitY and CERT-In for data and cyber matters."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What do we assume when we call for a single regulator?",
+     "hint": "Consider expertise.",
+     "guide": "That one body can understand every risk. Different activities have different risks and expertise."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Evaluate",
+     "q": "Give one argument for and one against a single regulator.",
+     "hint": "Think of gaps and depth.",
+     "guide": "For: fewer gaps and overlaps. Against: loss of specialised depth and risk of concentration of power."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Propose a coordination mechanism.",
+     "hint": "Think of councils and information sharing.",
+     "guide": "A joint forum with shared data, clear lead-regulator rules and common consumer protection standards."
+    }
+   ],
+   "insight": "FinTech cuts across regulators, so coordination and clear lead responsibilities matter.",
+   "misconception": "Assuming regulatory overlap is always a defect.",
+   "tip": "Map one real app to the regulators involved.",
+   "read": "s2"
+  },
+  {
+   "title": "Sandbox: help or favour?",
+   "scenario": "A start-up is admitted to the RBI sandbox, while a bank complains of an unfair advantage.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What does the sandbox allow, and what does it not?",
+     "hint": "Controlled testing, not exemption.",
+     "guide": "Live testing with limited customers and safeguards under supervision; it is not a permanent exemption or licence."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Analyse",
+     "q": "Why do the start-up and the bank see it differently?",
+     "hint": "Consider costs of compliance.",
+     "guide": "Start-up: lower barriers to test. Bank: it bears full compliance costs and fears a level-playing-field issue."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Evaluate",
+     "q": "What conditions keep a sandbox fair?",
+     "hint": "Think of selection and safeguards.",
+     "guide": "Clear eligibility, genuine innovation and consumer benefit, limits on scale, transparency and defined exit."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "What would be lost without sandboxes?",
+     "hint": "Think of learning.",
+     "guide": "Regulators would learn late and start-ups might avoid regulated areas or test without oversight."
+    }
+   ],
+   "insight": "Sandboxes balance innovation and protection when selection is fair and safeguards are real.",
+   "misconception": "Treating admission as approval to operate fully.",
+   "tip": "Have students draft sandbox eligibility rules.",
+   "read": "s7"
+  },
+  {
+   "title": "KYC: barrier or gate?",
+   "scenario": "A daily-wage worker without standard documents wants to open an account.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Why do KYC norms exist?",
+     "hint": "Think of fraud and laundering.",
+     "guide": "To verify identity, understand customers and prevent money laundering and fraud."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "How can KYC exclude people?",
+     "hint": "Think of documents and travel.",
+     "guide": "Lack of documents, address proof, branch distance and complexity can block access."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What is the assumption behind uniform strict KYC?",
+     "hint": "Is all risk equal?",
+     "guide": "That all customers pose equal risk. A risk-based approach allows simplified procedures for small, low-risk accounts."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Design a KYC pathway for this worker.",
+     "hint": "Think of eKYC, small accounts and limits.",
+     "guide": "Aadhaar eKYC or simplified small-account KYC with limits, upgradable after full verification, supported by business correspondents."
+    }
+   ],
+   "insight": "Risk-based, digital KYC can protect the system without shutting out the poor.",
+   "misconception": "Believing stricter KYC is always safer.",
+   "tip": "Ask students to list documents their own relatives lack.",
+   "read": "s9"
+  },
+  {
+   "title": "Who owns your data? DPDP",
+   "scenario": "A FinTech wants to use customer data to target advertisements and share it with partners.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "Who are the data principal and the data fiduciary here?",
+     "hint": "Individual and entity.",
+     "guide": "The customer is the data principal; the FinTech that decides purposes and means is the data fiduciary."
+    },
+    {
+     "type": "Assumptions",
+     "bloom": "Analyse",
+     "q": "What do we assume about consent and purpose?",
+     "hint": "Think of purpose limitation.",
+     "guide": "That consent given for one purpose covers all uses. The law expects data to be used for the stated purpose and minimised."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Apply",
+     "q": "Which obligations would apply?",
+     "hint": "Think of consent, security, notice, grievance.",
+     "guide": "Valid consent, clear notice, security safeguards, breach notification, respect for withdrawal and a grievance channel."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Evaluate",
+     "q": "How can personalisation coexist with data minimisation?",
+     "hint": "Think of zero-party data and on-device processing.",
+     "guide": "Collect only what is needed, ask users directly for preferences, process locally where possible and give control."
+    }
+   ],
+   "insight": "DPDP Act, 2023 rests on informed consent, purpose limitation and accountability of data fiduciaries.",
+   "misconception": "Thinking more data always improves service.",
+   "tip": "Ask students to rewrite a privacy notice.",
+   "read": "s11"
+  },
+  {
+   "title": "Is the tax on crypto fair?",
+   "scenario": "A trader loses money on one token and gains on another in FY 2025-26, and cannot offset the loss.",
+   "steps": [
+    {
+     "type": "Clarification",
+     "bloom": "Understand",
+     "q": "What are the key rules for AY 2026-27?",
+     "hint": "Sections 115BBH and 194S.",
+     "guide": "Flat 30% tax plus surcharge and cess on gains, only cost of acquisition deductible, 1% TDS and no set-off of losses against other income."
+    },
+    {
+     "type": "Evidence",
+     "bloom": "Analyse",
+     "q": "What effect does no loss set-off have on active traders?",
+     "hint": "Think of gross gains and net position.",
+     "guide": "They may pay tax on gains without relief for losses, so the effective burden can exceed their net profit."
+    },
+    {
+     "type": "Perspectives",
+     "bloom": "Evaluate",
+     "q": "What might policy-makers say in defence?",
+     "hint": "Consider speculation and revenue.",
+     "guide": "Discourage speculation, ensure revenue and keep the regime simple."
+    },
+    {
+     "type": "Implications",
+     "bloom": "Create",
+     "q": "Suggest one reform and its trade-off.",
+     "hint": "Think of limited loss relief.",
+     "guide": "Allow limited loss set-off against VDA gains; trade-off: more complexity and possible reduction of revenue."
+    }
+   ],
+   "insight": "Tax design for new assets involves trade-offs between simplicity, fairness, revenue and discouraging speculation.",
+   "misconception": "Assuming tax law will remain as it is for later years.",
+   "tip": "Check the latest Finance Act; the Income-tax Act, 2025 applies from 1 April 2026.",
+   "read": "s10"
+  }
+ ]
+}
