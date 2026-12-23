@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Learning Game — FinTech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<style>
+.g-card{background:#fff;border:1px solid var(--line,#dde2ec);border-radius:14px;padding:18px 20px;margin:0 0 16px;box-shadow:0 1px 3px rgba(27,42,65,.08)}
+.g-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.g-pill{display:inline-block;background:var(--line-soft,#e8eef7);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.chip{border:1px solid var(--navy-700,#1f4e8c);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit;font-size:.95rem}
+.chip.sel{background:var(--navy-700,#1f4e8c);color:#fff}
+.chip.used{opacity:.45}
+.slot{display:flex;align-items:center;gap:10px;border:1px dashed var(--line,#b9c6dc);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer;background:#fbfcfe}
+.slot:hover{background:var(--line-soft,#eef3fb)}
+.slot .who{min-width:150px;font-weight:700;color:var(--navy-700,#1f4e8c)}
+.slot.ok{border:1px solid var(--good,#2a7f6f);background:var(--good-tint,#e3f2ee)}
+.slot.no{border:1px solid #b3261e;background:#fbe9e7}
+.fb{font-size:.9rem;margin-top:4px;color:var(--ink-soft,#3b4a63)}
+.eras{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.era{border:1px solid var(--navy-700,#1f4e8c);border-radius:12px;padding:10px;min-height:110px;cursor:pointer;background:#fff}
+.era h4{margin:0 0 6px;font-size:1rem}.era small{color:var(--ink-soft,#3b4a63)}
+.era .chip{display:block;margin:6px 0;border-radius:10px;font-size:.85rem;text-align:left}
+.era .chip.ok{background:var(--good-tint,#e3f2ee);border-color:var(--good,#2a7f6f);color:inherit}
+.era .chip.no{background:#fbe9e7;border-color:#b3261e;color:inherit}
+.msg{background:#f6f7fb;border:1px solid var(--line,#dde2ec);border-radius:12px;padding:14px 16px;font-size:1.02rem;line-height:1.9}
+.tok{cursor:pointer;border-radius:4px;padding:1px 2px}
+.tok:hover{background:#fff3cd}
+.tok.on{background:#ffd9d4;outline:1px solid #b3261e}
+.tok.hit{background:var(--good-tint,#cfeee6);outline:1px solid var(--good,#2a7f6f)}
+.tok.miss{background:#fff3cd;outline:2px dashed #b08900}
+.tok.fp{background:#fbe9e7;text-decoration:line-through}
+.opts label{display:block;border:1px solid var(--line,#dde2ec);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.opts label.ok{background:var(--good-tint,#e3f2ee);border-color:var(--good,#2a7f6f)}
+.opts label.no{background:#fbe9e7;border-color:#b3261e}
+.big{font-size:2.6rem;font-weight:700;color:var(--navy-700,#1f4e8c)}
+.row-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+</style>
+</head>
+<body>
+<div id="topbar"></div>
+<main style="margin-top:0;"><div class="container" style="padding-top:28px;max-width:900px;">
+<a href="index.html" class="btn btn-ghost" style="margin-bottom:16px;">&larr; All activities</a>
+<div id="gameRoot"></div>
+</div></main>
+<footer><div class="container">FinTech — Quiz Hub</div></footer>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/app.js"></script>
+<script>
+(function(){
+const E=QuizApp.escapeHtml,root=document.getElementById("gameRoot");
+const gid=new URLSearchParams(location.search).get("id");
+let G=null,total=0,score=0,name="";
+QuizApp.renderTopbar();
+async function boot(){
+  if(!gid){root.innerHTML='<div class="empty-note">No game selected.</div>';return;}
+  try{const man=await (await fetch("games/manifest.json")).json();const e=man.find(m=>m.id===gid);if(!e)throw new Error("Game not found");G=await (await fetch(e.file)).json();}
+  catch(err){root.innerHTML='<div class="empty-note">Couldn\'t load this game ('+E(err.message)+').</div>';return;}
+  document.title=G.title+" — FinTech";
+  QuizApp.requireName(root,n=>{name=n;intro();});
+}
+function intro(){
+  root.innerHTML=`<div class="g-card"><span class="g-pill">${E(G.bloom)}</span><h2 style="margin:.4em 0">${E(G.title)}</h2><p>${E(G.intro)}</p><p><b>How to play.</b> ${E(G.how)}</p><p style="color:var(--ink-soft,#3b4a63)">Scoring: points are awarded for correct answers on your <b>first check</b>; you can fix mistakes afterwards to learn, but they earn no points. Maximum score: <b>${G.total}</b>.</p><div class="row-btns"><button class="btn btn-primary" id="go">Start</button><a class="btn btn-ghost" href="leaderboard.html?id=${encodeURIComponent("game-"+G.id)}">Leaderboard</a></div></div>`;
+  document.getElementById("go").onclick=()=>{score=0;total=G.total;({builder,timeline,spotter})[G.type]();};
+}
+async function finish(){
+  let saved=true;
+  try{await QuizApp.submitScore({quizId:"game-"+G.id,quizTitle:G.title,name,score,total});}catch(e){saved=false;}
+  const pct=Math.round(100*score/total);
+  const msg=pct>=90?"Outstanding.":pct>=70?"Well played.":pct>=50?"Good start; replay to improve.":"Keep practising; review the notes and try again.";
+  root.innerHTML=`<div class="g-card" style="text-align:center"><span class="g-pill">Game complete</span><h2>${E(G.title)}</h2><div class="big">${score} / ${total}</div><p>${msg}</p>${saved?"":'<p style="color:#b3261e">Your score could not be saved to the leaderboard.</p>'}<div class="row-btns" style="justify-content:center"><button class="btn btn-primary" id="again">Play again</button><a class="btn btn-ghost" href="leaderboard.html?id=${encodeURIComponent("game-"+G.id)}">View leaderboard</a><a class="btn btn-ghost" href="read.html?id=${encodeURIComponent(G.module)}">Read the notes</a></div><details style="text-align:left;margin-top:16px"><summary><b>Key takeaway</b></summary><p>${E(G.takeaway)}</p></details></div>`;
+  document.getElementById("again").onclick=()=>{score=0;({builder,timeline,spotter})[G.type]();};
+}
+/* ---------------- Ecosystem Builder ---------------- */
+function builder(){let ri=0;const R=G.rounds;
+  function round(){
+    if(ri>=R.length)return finish();
+    const r=R[ri];
+    if(r.kind==="match")return match(r);
+    return mcq(r);
+  }
+  function match(r){
+    const place={};let sel=null,checked=false,firstDone=false;
+    const draw=()=>{
+      const used=new Set(Object.values(place));
+      root.innerHTML=`<div class="g-card"><div class="g-top"><span class="g-pill">Round ${ri+1} of ${R.length}</span><span class="g-pill">Score ${score}</span></div><h3 style="margin:.2em 0">${E(r.title)}</h3><p>${E(r.instructions)}</p><div class="chips">${r.players.map(p=>`<button class="chip ${sel===p?"sel":""} ${used.has(p)?"used":""}" data-p="${E(p)}" type="button">${E(p)}</button>`).join("")}</div>${r.roles.map((x,i)=>{const cls=checked?(place[i]===x.answer?"ok":"no"):"";return `<div class="slot ${cls}" data-i="${i}"><span class="who">${place[i]?E(place[i]):"Tap to place"}</span><span>${E(x.text)}${checked?`<div class="fb">${place[i]===x.answer?"Correct. ":"Answer: <b>"+E(x.answer)+"</b>. "}${E(x.why)}</div>`:""}</span></div>`}).join("")}<div class="row-btns"><button class="btn btn-primary" id="chk" type="button">${checked?"Re-check":"Check answers"}</button>${checked?'<button class="btn btn-ghost" id="nx" type="button">Continue &rarr;</button>':""}</div></div>`;
+      root.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{sel=b.dataset.p;draw();});
+      root.querySelectorAll(".slot").forEach(s=>s.onclick=()=>{const i=+s.dataset.i;if(sel){Object.keys(place).forEach(k=>{if(place[k]===sel)delete place[k];});place[i]=sel;sel=null;checked=false;}else if(place[i]){delete place[i];checked=false;}draw();});
+      document.getElementById("chk").onclick=()=>{if(Object.keys(place).length<r.roles.length){alert("Place a player in every role first.");return;}
+        if(!firstDone){firstDone=true;score+=r.roles.filter((x,i)=>place[i]===x.answer).length;}
+        checked=true;draw();};
+      const nx=document.getElementById("nx");if(nx)nx.onclick=()=>{ri++;round();};
+    };draw();
+  }
+  function mcq(r){let qi=0;
+    const one=()=>{
+      if(qi>=r.questions.length){ri++;return round();}
+      const q=r.questions[qi];let done=false;
+      root.innerHTML=`<div class="g-card"><div class="g-top"><span class="g-pill">Round ${ri+1} of ${R.length}: ${E(r.title)}</span><span class="g-pill">Score ${score}</span></div><p><b>Scenario ${qi+1} of ${r.questions.length}.</b> ${E(q.q)}</p><div class="opts">${q.opts.map((o,i)=>`<label data-i="${i}">${String.fromCharCode(65+i)}. ${E(o)}</label>`).join("")}</div><div id="fb" class="fb"></div><div class="row-btns"><button class="btn btn-primary" id="nx" type="button" hidden>Next &rarr;</button></div></div>`;
+      root.querySelectorAll("label").forEach(l=>l.onclick=()=>{if(done)return;done=true;const i=+l.dataset.i,ok=i===q.ans;if(ok)score++;root.querySelectorAll("label").forEach(x=>{if(+x.dataset.i===q.ans)x.classList.add("ok");});if(!ok)l.classList.add("no");document.getElementById("fb").innerHTML=(ok?"<b>Correct.</b> ":"<b>Not quite.</b> ")+E(q.exp);const n=document.getElementById("nx");n.hidden=false;n.onclick=()=>{qi++;one();};});
+    };one();
+  }
+  round();
+}
+/* ---------------- FinTech Time Machine ---------------- */
+function timeline(){
+  const place={};let sel=null,checked=false,firstDone=false;
+  const draw=()=>{
+    const left=G.events.filter((e,i)=>place[i]==null);
+    root.innerHTML=`<div class="g-card"><div class="g-top"><span class="g-pill">Place every event in its era</span><span class="g-pill">Score ${score}</span></div><p>${E(G.instructions)}</p><div class="chips">${G.events.map((e,i)=>place[i]==null?`<button class="chip ${sel===i?"sel":""}" data-i="${i}" type="button">${E(e.text)}</button>`:"").join("")||"<i>All events placed.</i>"}</div><div class="eras">${G.eras.map((er,ei)=>`<div class="era" data-e="${ei}"><h4>${E(er.name)}</h4><small>${E(er.span)}</small>${G.events.map((e,i)=>place[i]===ei?`<button class="chip ${checked?(e.era===ei?"ok":"no"):""}" data-p="${i}" type="button">${E(e.text)}${checked&&e.era!==ei?`<br><small>Belongs to ${E(G.eras[e.era].name)}</small>`:""}</button>`:"").join("")}</div>`).join("")}</div>${checked?`<div class="fb" style="margin-top:12px">${G.events.map(e=>`<div><b>${E(e.text)}</b>: ${E(e.why)}</div>`).join("")}</div>`:""}<div class="row-btns"><button class="btn btn-primary" id="chk" type="button">${checked?"Re-check":"Check my timeline"}</button>${checked?'<button class="btn btn-ghost" id="fin" type="button">Finish &rarr;</button>':""}</div></div>`;
+    root.querySelectorAll(".chips .chip").forEach(b=>b.onclick=()=>{sel=+b.dataset.i;draw();});
+    root.querySelectorAll(".era").forEach(el=>el.onclick=(ev)=>{const pb=ev.target.closest("[data-p]");if(pb){delete place[+pb.dataset.p];checked=false;draw();return;}if(sel!=null){place[sel]=+el.dataset.e;sel=null;checked=false;draw();}});
+    document.getElementById("chk").onclick=()=>{if(Object.keys(place).length<G.events.length){alert("Place every event in an era first.");return;}
+      if(!firstDone){firstDone=true;score+=G.events.filter((e,i)=>place[i]===e.era).length;}checked=true;draw();};
+    const f=document.getElementById("fin");if(f)f.onclick=finish;
+  };draw();
+}
+/* ---------------- Scam Spotter ---------------- */
+function spotter(){let si=0;const S=G.scenarios;
+  const one=()=>{
+    if(si>=S.length)return finish();
+    const sc=S[si];const on=new Set();let checked=false,cat=null;
+    const draw=()=>{
+      root.innerHTML=`<div class="g-card"><div class="g-top"><span class="g-pill">Case ${si+1} of ${S.length}</span><span class="g-pill">Score ${score}</span></div><p><b>${E(sc.channel)}</b></p><div class="msg">${sc.tokens.map((t,i)=>{let c="tok";if(checked){const flag=t[1];if(on.has(i)&&flag)c+=" hit";else if(on.has(i)&&!flag)c+=" fp";else if(!on.has(i)&&flag)c+=" miss";}else if(on.has(i))c+=" on";return t[1]!==undefined&&t[1]!==null&&sc.tokens[i][2]!==0?`<span class="${c}" data-i="${i}">${E(t[0])}</span>`:E(t[0]);}).join("")}</div><p class="fb">Tap the phrases that are red flags. If the message looks genuine, flag nothing.</p><p><b>What is this?</b></p><div class="opts">${G.categories.map((c,i)=>`<label class="${checked?(i===sc.cat?"ok":(i===cat?"no":"")):""}" data-c="${i}"><input type="radio" name="cat" ${cat===i?"checked":""} ${checked?"disabled":""}> ${E(c)}</label>`).join("")}</div>${checked?`<div class="fb"><b>Why:</b> ${E(sc.why)}<br><b>Safe action:</b> ${E(sc.safe)}</div>`:""}<div class="row-btns"><button class="btn btn-primary" id="chk" type="button" ${checked?"hidden":""}>Check</button><button class="btn btn-ghost" id="nx" type="button" ${checked?"":"hidden"}>${si<S.length-1?"Next case &rarr;":"Finish &rarr;"}</button></div></div>`;
+      if(!checked){
+        root.querySelectorAll(".tok").forEach(t=>t.onclick=()=>{const i=+t.dataset.i;on.has(i)?on.delete(i):on.add(i);draw();});
+        root.querySelectorAll(".opts label").forEach(l=>l.onclick=(e)=>{e.preventDefault();cat=+l.dataset.c;draw();});
+        document.getElementById("chk").onclick=()=>{if(cat==null){alert("Choose what this message is.");return;}
+          const flags=sc.tokens.map((t,i)=>t[1]===true?i:-1).filter(i=>i>=0);
+          const perfect=flags.every(i=>on.has(i))&&[...on].every(i=>sc.tokens[i][1]===true);
+          if(perfect)score++;if(cat===sc.cat)score++;checked=true;draw();};
+      }else document.getElementById("nx").onclick=()=>{si++;one();};
+    };draw();
+  };one();
+}
+boot();
+})();
+</script>
+</body>
+</html>
