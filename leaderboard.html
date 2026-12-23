@@ -42,6 +42,14 @@
     const entry = manifest.find((q) => q.id === quizId);
     if (entry) title = entry.title;
   } catch (e) { /* ignore, fall back to id */ }
+  let gameId = null;
+  if (quizId.startsWith("game-")) {
+    try {
+      const gm = await (await fetch("games/manifest.json")).json();
+      const ge = gm.find((g) => "game-" + g.id === quizId);
+      if (ge) { title = ge.title; gameId = ge.id; }
+    } catch (e) { /* ignore */ }
+  }
 
   root.innerHTML = `
     <div class="section-head"><h2>Leaderboard — ${QuizApp.escapeHtml(title)}</h2><div class="rule"></div></div>
@@ -53,7 +61,7 @@
       </table>
     </div>
     <div style="margin-top:22px;">
-      <a class="btn btn-primary" href="quiz.html?id=${encodeURIComponent(quizId)}">Take this quiz</a>
+      ${gameId ? `<a class="btn btn-primary" href="game.html?id=${encodeURIComponent(gameId)}">Play this game</a>` : `<a class="btn btn-primary" href="quiz.html?id=${encodeURIComponent(quizId)}">Take this quiz</a>`}
     </div>`;
 
   if (QuizApp.isFallback()) {
