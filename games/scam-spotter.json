@@ -1,0 +1,210 @@
+{
+ "id": "scam-spotter",
+ "title": "Scam Spotter",
+ "type": "spotter",
+ "module": "1-fintech-eco-system",
+ "bloom": "Apply, Analyse",
+ "total": 14,
+ "intro": "Digital finance attracts fraudsters. Examine realistic messages, flag the red flags and say what each one is.",
+ "how": "Tap the phrases that you think are red flags. Choose what the message is, then press Check. Some messages are genuine, so flag nothing in those cases.",
+ "takeaway": "Frauds usually exploit people through urgency, fear and secrecy rather than breaking systems: never share OTPs or a UPI PIN to receive money, never install apps on a caller's request, and treat guaranteed returns as a warning sign.",
+ "categories": [
+  "Cyber fraud (phishing or social engineering)",
+  "Conduct risk (mis-selling or data misuse)",
+  "Genuine message"
+ ],
+ "scenarios": [
+  {
+   "channel": "SMS",
+   "tokens": [
+    [
+     "Dear customer, ",
+     null
+    ],
+    [
+     "your KYC will expire today",
+     true
+    ],
+    [
+     ". Click ",
+     null
+    ],
+    [
+     "http://bank-kyc-update.in/login",
+     true
+    ],
+    [
+     " and ",
+     null
+    ],
+    [
+     "share your OTP",
+     true
+    ],
+    [
+     " to avoid ",
+     null
+    ],
+    [
+     "account block",
+     false
+    ],
+    [
+     ".",
+     null
+    ]
+   ],
+   "cat": 0,
+   "why": "Urgency, a look-alike link and a request for an OTP are classic phishing signs.",
+   "safe": "Never click links in such messages; contact the bank through its official app or number."
+  },
+  {
+   "channel": "UPI app screen",
+   "tokens": [
+    [
+     "You have received Rs 4,999 from Rahul.",
+     false
+    ],
+    [
+     " ",
+     null
+    ],
+    [
+     "Enter your UPI PIN to receive the amount.",
+     true
+    ]
+   ],
+   "cat": 0,
+   "why": "A UPI PIN is needed only to send money, never to receive it.",
+   "safe": "Decline the request and report it in the app and to the bank."
+  },
+  {
+   "channel": "Phone call",
+   "tokens": [
+    [
+     "I am calling from the head office of your bank.",
+     false
+    ],
+    [
+     " ",
+     null
+    ],
+    [
+     "Your account has been hacked",
+     true
+    ],
+    [
+     ". ",
+     null
+    ],
+    [
+     "Install this screen-sharing app",
+     true
+    ],
+    [
+     " so I can secure your money.",
+     null
+    ]
+   ],
+   "cat": 0,
+   "why": "Fear plus remote-access software lets a fraudster see your OTPs and control your phone.",
+   "safe": "Hang up, never install apps on a caller's request, and call the bank on its official number."
+  },
+  {
+   "channel": "Loan app advertisement",
+   "tokens": [
+    [
+     "Instant loan in 2 minutes! ",
+     null
+    ],
+    [
+     "Allow access to contacts, photos and messages.",
+     true
+    ],
+    [
+     " ",
+     null
+    ],
+    [
+     "Pay a processing fee of Rs 1,500 before disbursal.",
+     true
+    ]
+   ],
+   "cat": 1,
+   "why": "Excess data permissions and fees demanded before disbursal signal unfair practices and possible data misuse.",
+   "safe": "Borrow only from RBI-regulated lenders, read the Key Fact Statement and grant minimal permissions."
+  },
+  {
+   "channel": "WhatsApp message",
+   "tokens": [
+    [
+     "Join our VIP group! ",
+     null
+    ],
+    [
+     "Guaranteed 40% monthly returns",
+     true
+    ],
+    [
+     " on crypto. ",
+     null
+    ],
+    [
+     "Limited seats, invest today.",
+     true
+    ]
+   ],
+   "cat": 1,
+   "why": "Guaranteed high returns and artificial scarcity are mis-selling red flags, often by unregistered advisers.",
+   "safe": "Check SEBI registration of advisers and treat guaranteed returns as a warning sign."
+  },
+  {
+   "channel": "SMS",
+   "tokens": [
+    [
+     "Your SIM will be blocked in 2 hours. ",
+     null
+    ],
+    [
+     "Press 1 to upgrade to 5G",
+     true
+    ],
+    [
+     " and ",
+     null
+    ],
+    [
+     "share the 20-digit SIM number",
+     true
+    ],
+    [
+     ".",
+     null
+    ]
+   ],
+   "cat": 0,
+   "why": "Sharing SIM details can enable a SIM swap and the capture of your OTPs.",
+   "safe": "Contact your mobile operator through its official channel; do not share SIM details."
+  },
+  {
+   "channel": "Bank SMS",
+   "tokens": [
+    [
+     "Rs 500 debited from your account at a store.",
+     false
+    ],
+    [
+     " ",
+     null
+    ],
+    [
+     "If this was not you, call the number printed on the back of your card or use the bank app.",
+     false
+    ]
+   ],
+   "cat": 2,
+   "why": "This message gives information, asks for no secrets and points you to official channels.",
+   "safe": "No action needed beyond checking your own transaction; ignoring genuine alerts is also risky."
+  }
+ ]
+}

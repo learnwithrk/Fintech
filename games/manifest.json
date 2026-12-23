@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ecosystem-builder",
+    "title": "Ecosystem Builder",
+    "subject": "FinTech Module I",
+    "file": "games/ecosystem-builder.json",
+    "bloom": "Understand, Apply",
+    "total": 10,
+    "blurb": "Every FinTech service depends on many players working together. Build the ecosystem and then use it to solve everyday problems."
+  },
+  {
+    "id": "time-machine",
+    "title": "FinTech Time Machine",
+    "subject": "FinTech Module I",
+    "file": "games/time-machine.json",
+    "bloom": "Remember, Understand",
+    "total": 11,
+    "blurb": "FinTech did not begin with apps. Travel through time and place each milestone in its correct era."
+  },
+  {
+    "id": "scam-spotter",
+    "title": "Scam Spotter",
+    "subject": "FinTech Module I",
+    "file": "games/scam-spotter.json",
+    "bloom": "Apply, Analyse",
+    "total": 14,
+    "blurb": "Digital finance attracts fraudsters. Examine realistic messages, flag the red flags and say what each one is."
+  }
+]

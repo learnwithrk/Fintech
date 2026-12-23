@@ -1,0 +1,103 @@
+{
+ "id": "ecosystem-builder",
+ "title": "Ecosystem Builder",
+ "type": "builder",
+ "module": "1-fintech-eco-system",
+ "bloom": "Understand, Apply",
+ "total": 10,
+ "intro": "Every FinTech service depends on many players working together. Build the ecosystem and then use it to solve everyday problems.",
+ "how": "Round 1: tap a player, then tap the role it fulfils (tap a placed player to remove it). Round 2: choose the best answer for three real-life situations.",
+ "takeaway": "No single player can deliver a modern financial service alone: start-ups, banks, technology firms, infrastructure bodies, regulators, investors and customers each carry specific responsibilities, and good design makes those responsibilities clear.",
+ "rounds": [
+  {
+   "kind": "match",
+   "title": "Match each player to its role",
+   "instructions": "Seven players, seven roles. Each player is used once.",
+   "players": [
+    "FinTech start-up",
+    "Bank",
+    "Technology firm",
+    "NPCI",
+    "RBI",
+    "Venture capital investor",
+    "Customer"
+   ],
+   "roles": [
+    {
+     "text": "Designs the app and owns the customer interface.",
+     "answer": "FinTech start-up",
+     "why": "Start-ups innovate and build the user experience."
+    },
+    {
+     "text": "Holds the licence, deposits and the customer's trust.",
+     "answer": "Bank",
+     "why": "Financial institutions supply licences, capital and trust."
+    },
+    {
+     "text": "Supplies cloud, AI and security platforms.",
+     "answer": "Technology firm",
+     "why": "Technology developers provide the infrastructure others build on."
+    },
+    {
+     "text": "Operates the shared switch that routes UPI payments between banks.",
+     "answer": "NPCI",
+     "why": "Infrastructure bodies run neutral shared rails."
+    },
+    {
+     "text": "Authorises payment systems and protects consumers.",
+     "answer": "RBI",
+     "why": "Regulators frame rules, license entities and handle consumer protection."
+    },
+    {
+     "text": "Funds early-stage firms in return for ownership.",
+     "answer": "Venture capital investor",
+     "why": "Investors provide growth capital to start-ups."
+    },
+    {
+     "text": "Adopts the service and supplies data and feedback.",
+     "answer": "Customer",
+     "why": "Customers drive demand and also bear risks."
+    }
+   ]
+  },
+  {
+   "kind": "mcq",
+   "title": "Solve the situation",
+   "questions": [
+    {
+     "q": "A customer's UPI payment is debited but the merchant never receives it. Where should the customer complain first?",
+     "opts": [
+      "The venture capital investor who funded the app",
+      "The payment app or the customer's bank",
+      "The cloud provider",
+      "The stock exchange"
+     ],
+     "ans": 1,
+     "exp": "The app and the bank have the grievance process; if unresolved the matter can go to NPCI dispute handling and the RBI Integrated Ombudsman Scheme."
+    },
+    {
+     "q": "Which player's neutrality matters most in keeping payment rails open to every app and bank?",
+     "opts": [
+      "A single start-up",
+      "The infrastructure body, such as NPCI",
+      "A venture capital investor",
+      "A technology vendor"
+     ],
+     "ans": 1,
+     "exp": "A neutral infrastructure body prevents any one private provider from controlling the market."
+    },
+    {
+     "q": "A new payment idea needs to be tested with a limited number of real users under supervision. Who offers a regulatory sandbox?",
+     "opts": [
+      "The RBI",
+      "The customer",
+      "The venture capital investor",
+      "The start-up itself"
+     ],
+     "ans": 0,
+     "exp": "The RBI Regulatory Sandbox allows controlled live testing with safeguards."
+    }
+   ]
+  }
+ ]
+}

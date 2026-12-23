@@ -1,0 +1,87 @@
+{
+ "id": "time-machine",
+ "title": "FinTech Time Machine",
+ "type": "timeline",
+ "module": "1-fintech-eco-system",
+ "bloom": "Remember, Understand",
+ "total": 11,
+ "intro": "FinTech did not begin with apps. Travel through time and place each milestone in its correct era.",
+ "how": "Tap an event, then tap the era where it belongs (tap a placed event to take it back). Press Check when all events are placed.",
+ "instructions": "Eras follow Arner, Barberis and Buckley: FinTech 1.0 (1866 to 1967), 2.0 (1967 to 2008), 3.0 (2008 onwards) and 3.5 (emerging economies).",
+ "takeaway": "FinTech has evolved in phases: telegraph-based connectivity, bank digitisation, start-up and smartphone entry after 2008, and inclusion-led innovation in emerging economies.",
+ "eras": [
+  {
+   "name": "FinTech 1.0",
+   "span": "1866 to 1967"
+  },
+  {
+   "name": "FinTech 2.0",
+   "span": "1967 to 2008"
+  },
+  {
+   "name": "FinTech 3.0",
+   "span": "2008 onwards"
+  },
+  {
+   "name": "FinTech 3.5",
+   "span": "Emerging economies"
+  }
+ ],
+ "events": [
+  {
+   "text": "Transatlantic telegraph cable carries financial messages (1866)",
+   "era": 0,
+   "why": "The 1866 cable opens FinTech 1.0 by linking markets across the ocean."
+  },
+  {
+   "text": "Telegraphic fund transfers link distant banks",
+   "era": 0,
+   "why": "Early electronic transfers belong to the telegraph-based first phase."
+  },
+  {
+   "text": "First ATM appears in London (1967)",
+   "era": 1,
+   "why": "1967 marks the start of FinTech 2.0, when banks digitised themselves."
+  },
+  {
+   "text": "SWIFT standardises messages between banks (1973)",
+   "era": 1,
+   "why": "SWIFT is a core FinTech 2.0 infrastructure."
+  },
+  {
+   "text": "Screen-based stock exchanges replace trading floors",
+   "era": 1,
+   "why": "Electronic exchanges, such as NASDAQ and India's NSE, are FinTech 2.0."
+  },
+  {
+   "text": "Core banking and internet banking spread across Indian banks",
+   "era": 1,
+   "why": "Banks computerising their own services is typical of FinTech 2.0."
+  },
+  {
+   "text": "Bitcoin white paper is published (2008)",
+   "era": 2,
+   "why": "The post-crisis period, from 2008, is FinTech 3.0."
+  },
+  {
+   "text": "Peer-to-peer lending and robo advisors enter after the crisis",
+   "era": 2,
+   "why": "New start-up entrants are the hallmark of FinTech 3.0."
+  },
+  {
+   "text": "Smartphone-based investment and payment apps reach millions",
+   "era": 2,
+   "why": "Smartphones and cloud made 3.0 start-ups scalable."
+  },
+  {
+   "text": "JAM trinity: Jan Dhan, Aadhaar and mobile phones (2014)",
+   "era": 3,
+   "why": "Public rails and inclusion in emerging economies characterise FinTech 3.5."
+  },
+  {
+   "text": "Mobile money and public payment rails leapfrog branches in Asia and Africa",
+   "era": 3,
+   "why": "Inclusion-led innovation in developing economies is FinTech 3.5."
+  }
+ ]
+}
