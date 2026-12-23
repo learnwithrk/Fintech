@@ -28,6 +28,11 @@
       <div class="empty-note">Loading quizzes…</div>
     </div>
 
+    <div class="section-head" id="games"><h2>Learning games</h2><div class="rule"></div></div>
+    <div id="gameList" class="quiz-list">
+      <div class="empty-note">Loading games…</div>
+    </div>
+
     <div class="section-head"><h2>Interactive presentations</h2><div class="rule"></div></div>
     <div id="interList" class="quiz-list">
       <div class="empty-note">Loading presentations…</div>
@@ -80,6 +85,27 @@ QuizApp.renderTopbar();
     `).join("");
   } catch (e) {
     listEl.innerHTML = `<div class="empty-note">Couldn't load the quiz list (${QuizApp.escapeHtml(e.message)}).</div>`;
+  }
+})();
+
+(async function loadGames() {
+  const listEl = document.getElementById("gameList");
+  try {
+    const manifest = await (await fetch("games/manifest.json")).json();
+    listEl.innerHTML = manifest.map((g, i) => `
+      <div class="quiz-card">
+        <div class="num">${i + 1}</div>
+        <div class="body">
+          <h3>${QuizApp.escapeHtml(g.title)}</h3>
+          <div class="meta">${QuizApp.escapeHtml(g.subject)} · ${QuizApp.escapeHtml(g.bloom)} · ${g.total} points</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost" href="leaderboard.html?id=${encodeURIComponent("game-" + g.id)}">Leaderboard</a>
+          <a class="btn btn-primary" href="game.html?id=${encodeURIComponent(g.id)}">Play</a>
+        </div>
+      </div>`).join("");
+  } catch (e) {
+    listEl.innerHTML = `<div class="empty-note">Couldn't load the games (${QuizApp.escapeHtml(e.message)}).</div>`;
   }
 })();
 
